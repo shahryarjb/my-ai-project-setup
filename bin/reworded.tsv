@@ -186,3 +186,4 @@ how it is done in a cms extension is in docs/agents/	project/docs/principles/REA
 keep this sentence only when the repo is private:	project/docs/agents/words.md	the core no longer has that task
 -- this repo is private, so never pass its path to mix mishka cms core.gettext.extensions	project/docs/agents/words.md	the core no longer has that task
 it writes our messages into the core's public .pot files.	project/docs/agents/words.md	the core no longer has that task
+each page reads its own gate from here:	project/docs/agents/extension-wiring.md	the core's PageGuard gates each page already
