@@ -117,6 +117,7 @@ fit	.dialyzer_ignore.exs
 copy	.ex_dna.exs
 fit	.formatter.exs
 copy	.githooks/pre-commit
+copy	.githooks/pre-push
 copy	.github/copilot-instructions.md
 optional	.github/dependabot.yml
 fit	.github/workflows/ci.yml

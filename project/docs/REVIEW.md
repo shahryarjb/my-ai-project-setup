@@ -12,7 +12,7 @@ Report these first, and hold the change for them:
 <!-- FIT: what must never happen to a person in this project -->
 - **Something happens twice, is lost, or goes on without the person it had to ask**, or money is spent past its budget.
 - **A secret or personal data is written down**: personal data, a token or a key in a
-  log, error, telemetry or job argument.
+  log, error, telemetry or job argument, or in the state or a message of a process, which a crash logs whole.
 - **An action nobody guards**: no policy, `authorize?: false`, an internal action reachable without
   the check that lets only our own code in, a webhook applied before its signature is checked.
 - **A job that does its work twice** when it runs twice, or loses a status changed while it ran.

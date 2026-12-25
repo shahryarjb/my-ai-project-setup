@@ -118,7 +118,7 @@ modules that are compiled only when the other one is there. Such optional ones t
 │   ├── hooks/                   stops commands that lose work
 │   └── settings.json            what an agent may do
 ├── .github/                     CI, thin callers of the shared workflows
-├── .githooks/                   the check before a commit
+├── .githooks/                   the check before a commit, the notes before a push
 └── LICENSES/  REUSE.toml        the licence of each file
 ```
 

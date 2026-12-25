@@ -15,6 +15,8 @@
   the range. A gap smaller than the range is no difference.
 - **Name what limits it**: the query, one process, the CPU, the network. Without that you do not know what you measured.
 - **Did the work happen?** Count errors and look at the result. A refusal, a cache hit or a stream nobody reads is fast too.
+- **A check fails loudly when its setup did not happen**: a build that failed, a server still on the old code, no rows. A check that
+  passes then is worse than none. A result better than it can be is a fault in the check until you know why.
 - **Is it like production?** The same data size, the pool, a compiled release or `MIX_ENV=prod`, no code reloader.
 - **Does it matter to a person?** Give the whole request beside the part: a part that is 1% of it can win 1%.
 

@@ -16,4 +16,7 @@
 - **Nothing of a person is written down when code fails**: a failure is logged with what kind it is and where,
   never with `Exception.format`, `Exception.message` or an `inspect` of a value; the same goes for telemetry
   metadata, job arguments and the text a page shows about a plugin.
+- **A process that crashes writes its state, its last message and the arguments of the failed call to the log**, though no line of
+  ours logs them. A secret in there sits in a struct whose `Inspect` hides it: that covers all three. `format_status/1` of the
+  `GenServer` hides the state and the message alone, for what is not a secret but is about a person.
 - A person reads a short sentence that says what to do next. The dump goes nowhere near them.

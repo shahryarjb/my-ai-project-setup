@@ -174,3 +174,5 @@ fire the research subagents. for each research ticket you just created	project/.
 otherwise take the first frontier ticket in order.	project/.claude/skills/wayfinder/SKILL.md	reworded by Matt Pocock, 688f28b
 post the answer as a resolution comment , close the issue, and append	project/.claude/skills/wayfinder/SKILL.md	reworded by Matt Pocock, 688f28b
 meet a page that hangs, a job that stalls or a message that never come	project/AGENTS.md	recon or erlfmt was added to the sentence
+personal data, a token or a key in a log, error, telemetry or job argu	project/docs/REVIEW.md	the sentence got an addition: crash logs, the push hook
+work passed on │ └── review.md contracts.md guardrails.md ├── .claude/	project/docs/STRUCTURE.md	the sentence got an addition: crash logs, the push hook

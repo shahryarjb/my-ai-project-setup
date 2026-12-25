@@ -42,6 +42,7 @@ The files as they were when this repo was filled. A commit does not change, so t
 | `docs/agents/writing-a-plugin.md` | C's `docs/plugins/README.md` and `usage-rules.md`; A's `docs/plugin-in-one-page.md` | `a0558e51`, `0bf3ec67` |
 | `docs/handoffs/README.md`, `GLOSSARY.md`, `usage-rules*`, `dependency-rules.md` | skeletons written from C and A | - |
 | `FRICTION.md`, `TODO.md` | the rules of the two files, with an empty table | - |
+| `.githooks/pre-push`; lines in `AGENTS.md`, `errors.md`, `processes.md`, `performance.md`, `REVIEW.md`, `adr/README.md` | ideas from [mob](https://github.com/GenericJam/mob) (MIT), own words, tried before written (2026-12-25) | - |
 | `erlfmt` in `mix.exs.parts` and the commit hook | new (2026-12-25, asked by the owner) | - |
 | `project/docs/agents/recon.md` | new (2026-12-25): from recon's own docs, every call tried on a node | - |
 | `project/docs/STRUCTURE.md` | new (2026-12-25): the repos from their `mix.exs` and GitHub pages, the tree from Automation, Commerce, Blog, Document and the core, compared line by line | - |

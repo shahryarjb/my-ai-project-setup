@@ -14,6 +14,12 @@ Every `GenServer.call/3` waits in that process's mailbox behind every other call
 - Do slow work (HTTP, a database transaction, a file) outside the callback: hand it to a task and reply later with `GenServer.reply/2`, or do it in the caller.
 - `handle_continue` is for a process's own setup after `init`; a sync call after it is a test barrier, never a sleep.
 
+## Started is not ready
+
+`{:error, {:already_started, pid}}` says the name is taken, not that `init/1` is done: the name comes first. A caller that takes it
+for ready can meet an ETS table that is not there yet. Start such a process under the supervisor, before those who use it. Where
+it must start on first use, make one `call` to it before you touch what its `init/1` creates.
+
 ## Anti-patterns to check
 
 - Elixir: <https://hexdocs.pm/elixir/process-anti-patterns.html>, code, design and macro anti-patterns.

@@ -154,6 +154,8 @@ owner (`docs/agents/ash.md`).
 3. After acting, prove it independently: a test written from the requirement that goes red with the
    fix taken out and green with it back, or a review by someone who is not the author (`/code-review`).
    When a result surprises you, re-check your own steps first; suspect the tool or the browser last.
+   Say how far you proved it: unit test, a browser, another repo, or the released package. Name what you
+   could not reach and why, never pass over it in silence.
 4. Check what another agent reports, in the code or by running it, before you act on it.
 5. Every guess or missing tool is a row in `FRICTION.md`. A stage ends with no `open` row there: each
    one closed as a check, a rule, a helper or a decision.
