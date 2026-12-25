@@ -1,0 +1,57 @@
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Mishka Group contributors <https://github.com/shahryarjb/my-ai-project-setup/graphs/contributors>
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+# bin/check <folder> [app Module "Name"]
+# Names the files of project/ that <folder> misses, and the shared ones that differ. Changes nothing.
+# Exit status: 0 nothing missing or differing, 1 something is, 2 wrong use.
+
+set -euo pipefail
+source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
+
+[[ $# -eq 1 || $# -eq 4 ]] || { echo 'usage: bin/check <folder> [app Module "Name"]' >&2; exit 2; }
+target=$1
+[[ -d $target ]] || { echo "no such folder: $target" >&2; exit 2; }
+
+if [[ $# -eq 4 ]]; then
+  app=$2 module=$3 name=$4
+else
+  [[ -f $target/mix.exs ]] || { echo "no mix.exs: give app, Module and Name" >&2; exit 2; }
+  app=$(sed -nE 's/^ *(@app |app: ):([a-z0-9_]+).*/\2/p' "$target/mix.exs" | head -1)
+  module=$(sed -nE 's/^defmodule ([A-Za-z0-9.]+)\.MixProject.*/\1/p' "$target/mix.exs" | head -1)
+  name=$(printf '%s' "$app" | tr '_' ' ' | awk '{for (i = 1; i <= NF; i++) $i = toupper(substr($i, 1, 1)) substr($i, 2)} 1')
+fi
+area=${app#mishka_}
+valid_names
+
+tmp=$(mktemp)
+trap 'rm -f "$tmp"' EXIT
+
+# How a file is held, from bin/files.tsv: copy (identical), fit (only has to exist), optional.
+kind_of() { awk -F '\t' -v path="$1" '$2 == path { print $1 }' "$root/bin/files.tsv"; }
+
+same=0 present=0
+missing=() differs=()
+while IFS= read -r file; do
+  kind=$(kind_of "$file")
+  path=$(filled "$file")
+  if [[ $kind == optional || $path == mix.exs.parts ]]; then
+    continue
+  elif [[ ! -e $target/$path ]]; then
+    missing+=("$path ($kind)")
+  elif [[ $kind == copy ]]; then
+    fill_file "$file" "$tmp"
+    if cmp -s "$tmp" "$target/$path"; then same=$((same + 1)); else differs+=("$path"); fi
+  else
+    present=$((present + 1))
+  fi
+done < <(project_files)
+
+echo "$target as $app, $module, $name"
+echo "Identical: $same. Present and fitted per project (not compared): $present."
+echo "Missing (${#missing[@]}):"
+[[ ${#missing[@]} -eq 0 ]] || printf '  %s\n' "${missing[@]}"
+echo "Differ from here (${#differs[@]}):"
+[[ ${#differs[@]} -eq 0 ]] || printf '  %s\n' "${differs[@]}"
+[[ ${#missing[@]} -eq 0 && ${#differs[@]} -eq 0 ]]

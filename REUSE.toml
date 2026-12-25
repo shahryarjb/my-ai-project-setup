@@ -1,0 +1,25 @@
+version = 1
+
+[[annotations]]
+path = ["**/*.md", "**/*.json", "**/*.yml", "**/*.toml", "**/*.tsv", "REUSE.toml", ".gitignore", "project/**", "optional/**", "reference/**", "LICENSES/**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Mishka Group contributors <https://github.com/shahryarjb/my-ai-project-setup/graphs/contributors>"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["project/.claude/skills/**", "optional/.claude/skills/**", "reference/*/.claude/skills/domain-modeling/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Matt Pocock"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["project/.claude/skills/mishka-*/**", "project/.claude/skills/verify/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Mishka Group contributors <https://github.com/shahryarjb/my-ai-project-setup/graphs/contributors>"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["project/.claude/skills/elixir/**", "optional/.claude/skills/jido/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Jidoka Labs"
+SPDX-License-Identifier = "Apache-2.0"

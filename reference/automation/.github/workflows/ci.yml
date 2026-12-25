@@ -1,0 +1,40 @@
+# SPDX-FileCopyrightText: 2026 Mishka Group contributors <https://github.com/mishka-group/mishka_automation/graphs/contributors>
+#
+# SPDX-License-Identifier: Apache-2.0
+
+name: CI
+
+# The shared Mishka CI (mishka-group/mishka_cms, mishka-ci.yml): hex.audit, compile with warnings as
+# errors, format, credo with ex_slop and jump_credo_checks, Credence, sobelow, deps.audit, unused
+# deps, dialyzer, ex_dna and the tests, each as its own job. `mix ci` runs the same steps locally.
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  # A push to master waits for the run before it, so one always finishes; a pull request starts over.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: mishka-group/mishka_cms/.github/workflows/mishka-ci.yml@ci-v1
+    with:
+      credence-task: mishka_automation.credence
+      sobelow: true
+      # Postgres 18 with pgvector 1.0 for the suite (Knowledge), its schema made from the resources
+      # it reaches, the core's included; the migrations are generated here, never committed.
+      postgres: true
+      postgres-image: pgvector/pgvector:1.0.0-pg18
+      pre-test: mix ash.codegen ci
+      # The suite builds a theme's CSS with Tailwind's own program (#215).
+      tailwind-cache: true
+      # Four machines, each with its own Postgres, share the test files.
+      partitions: 4
+      # The runner of the coding agents is a program of its own, with none of the CMS.
+      subprojects: '["runner"]'

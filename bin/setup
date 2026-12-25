@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Mishka Group contributors <https://github.com/shahryarjb/my-ai-project-setup/graphs/contributors>
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+# bin/setup <folder> <app> <Module> <"Name">
+# Copies project/ into <folder> and fills the placeholders. A file that exists is never overwritten; it is listed.
+
+set -euo pipefail
+source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
+
+[[ $# -eq 4 ]] || { echo 'usage: bin/setup <folder> <app> <Module> <"Name">' >&2; exit 2; }
+target=$1 app=$2 module=$3 name=$4 area=${2#mishka_}
+valid_names
+
+mkdir -p "$target"
+written=0
+kept=()
+while IFS= read -r file; do
+  path=$(filled "$file")
+  to=$target/$path
+  if [[ -e $to || -L $to ]]; then
+    kept+=("$path")
+    continue
+  fi
+  mkdir -p "$(dirname "$to")"
+  fill_file "$file" "$to"
+  written=$((written + 1))
+done < <(project_files)
+
+echo "Written: $written files into $target"
+if [[ ${#kept[@]} -gt 0 ]]; then
+  echo "Kept as they were (${#kept[@]}); bin/check says which differ:"
+  printf '  %s\n' "${kept[@]}"
+fi
+echo "Next: fill every FIT line (grep -rn 'FIT:' $target), move mix.exs.parts into mix.exs and delete it,"
+echo "then: git config core.hooksPath .githooks"
