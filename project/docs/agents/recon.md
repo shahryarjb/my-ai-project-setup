@@ -1,5 +1,7 @@
 # recon: ask a running node one question
 
+<!-- FIT: say which of these tools mix.exs has; a missing one is a line of TODO.md. A library with no process has no such page -->
+
 `recon` (Hex, BSD-3-Clause, by Fred Hebert) looks inside a running BEAM without hurting it: which process is stuck, who holds the
 memory, and which calls really arrive with which arguments. Use it instead of guessing or adding `IO.inspect`. It is a dependency
 of `dev` and `test` alone, so a release never has it. Every call here was run with recon 2.5.6 on Elixir 1.19.5, OTP 28.

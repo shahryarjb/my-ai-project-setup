@@ -27,7 +27,8 @@ Hard rules 4, 21 and 22 in full.
 - **The Ash ecosystem first, checked deeply in the newest docs**: before designing data, rules, reactions, history or
   jobs, read the newest docs of Ash and its extensions on hexdocs and the Ash blog (<https://ash-hq.org/blog>), where new
   features land first. Use what they offer before writing it; when it does not fit, write why in `docs/agents/ash.md`, with
-  the date and the version. This repo is always multi-tenant (`site_id`, attribute strategy), versioned (AshPaperTrail) and event-based, so the
+  the date and the version. <!-- FIT: what this repo has of these today -->
+  This repo is always multi-tenant (`site_id`, attribute strategy), versioned (AshPaperTrail) and event-based, so the
   ecosystem's pieces for those come first: AshOban, AshPaperTrail, AshArchival, AshStateMachine, AshEvents. A resource that
   reacts to another resource's action does it by a signal, never by an `after_action` that calls the other domain; another
   extension extends us by mishka_installer events, never by our signals. "The state at a past time" and "a change that takes
@@ -164,6 +165,7 @@ WITHOUT OVERLAPS)`, `PERIOD` foreign keys with no `ON DELETE` / `ON UPDATE`), co
 retried up to 25 times then `AshPostgres.Temporal.WriteConflict`, one point in time per read,
 custom changes and validations marked temporal-safe, manual actions not handled.
 
+<!-- FIT: the version min_pg_version/0 gives -->
 **PostgreSQL 18+ is required here** (`{{MODULE}}.Repo.min_pg_version/0`), as in the CMS and the
 shared CI, so temporal resources may be used. {{NAME}} uses none yet.
 

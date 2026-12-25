@@ -8,7 +8,7 @@ installer. Read this before a visitor sees anything of {{NAME}}. The ones to rea
 
 ## What the CMS has
 
-Hard rule 30 in full. **Use what the CMS has** the log is Activity, notices go through
+Hard rule 30 in full. **Use what the CMS has**: the log is Activity, notices go through
 `MishkaCmsCore.Notify.deliver/2`, emails through `MishkaCmsCore.Mail`, the Overview cards are
 `MishkaCmsCore.Dashboard.Widget` widgets, people and permissions are the CMS's. A public page is
 kit components on an installer-made CMS page, never a public LiveView nor a controller that

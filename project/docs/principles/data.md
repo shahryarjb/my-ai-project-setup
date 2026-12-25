@@ -1,7 +1,7 @@
 # Data
 
 - **A shape has a name and is checked where it comes in**: a form, a webhook, a job's arguments, a plugin's answer. Behind that
-  edge code trusts it and matches on it. How we declare one: guarded_struct, `docs/agents/guarded-struct.md` in an extension.
+  edge code trusts it and matches on it. How we declare one: guarded_struct (`docs/agents/guarded-struct.md`, where the repo has that guide).
 - **States that cannot be are not writable.** Two booleans that cannot both be true are one field with named values:
 
   ```elixir

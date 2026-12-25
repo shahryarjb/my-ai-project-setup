@@ -9,8 +9,8 @@
 ## One copy of each helper
 
 A function written the same way in two modules moves to `_helpers.ex` of the closest folder that holds every caller
-(`{{MODULE}}.Accounts.Helpers`), and once that holds two topics or passes about 150 lines, to `__helpers/<topic>.ex` in its
-place (`{{MODULE}}.Helpers.Secret`). A folder has one or the other, never both. Helpers are pure, with `@doc`, `@spec` and a
+(`MyApp.Accounts.Helpers`), and once that holds two topics or passes about 150 lines, to `__helpers/<topic>.ex` in its
+place (`MyApp.Helpers.Secret`). A folder has one or the other, never both. Helpers are pure, with `@doc`, `@spec` and a
 test at the mirrored path. The full rules: the `mishka-code-design` skill, `references/structure.md`.
 
 ## Dead code

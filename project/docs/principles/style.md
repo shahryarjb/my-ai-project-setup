@@ -53,4 +53,4 @@ any public Mishka repo, bring it here in its own commit, with no private reposit
 ## Erlang
 
 Write Elixir. An `.erl` file in `src/` is for what only Erlang can do, and its moduledoc says what that is. Format it with
-`mix erlfmt --write src/<file>.erl`; the commit hook checks it.
+`mix erlfmt --write src/<file>.erl`; the commit hook checks it where `erlfmt` is a dependency.
