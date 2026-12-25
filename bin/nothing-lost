@@ -5,12 +5,12 @@
 #
 # bin/nothing-lost [commit]
 # Every sentence the rules, guides and skills had at <commit> (origin/master when none is given) still stands somewhere in
-# project/, optional/ or decisions/, or has a line in bin/reworded.tsv. Names the ones that do not. Changes nothing.
+# project/, library/, optional/ or decisions/, or has a line in bin/reworded.tsv. Names the ones that do not. Changes nothing.
 # A line of bin/reworded.tsv: the first words of the old sentence, a tab, the file that says it now, a tab, why.
 # Exit status: 0 nothing lost, 1 something is.
 
 root = __DIR__ |> Path.join("..") |> Path.expand()
-folders = ~w(project optional decisions)
+folders = ~w(project library optional decisions)
 commit = List.first(System.argv()) || "origin/master"
 
 git = fn args ->

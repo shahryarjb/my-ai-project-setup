@@ -3,13 +3,16 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 #
-# bin/setup <folder> <app> <Module> <"Name">
+# bin/setup [--library] <folder> <app> <Module> <"Name">
+# --library: for a package that works without the CMS.
 # Copies project/ into <folder> and fills the placeholders. A file that exists is never overwritten; it is listed.
 
 set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
 
-[[ $# -eq 4 ]] || { echo 'usage: bin/setup <folder> <app> <Module> <"Name">' >&2; exit 2; }
+library_option "$@"
+[[ $profile == extension ]] || shift
+[[ $# -eq 4 ]] || { echo 'usage: bin/setup [--library] <folder> <app> <Module> <"Name">' >&2; exit 2; }
 target=$1 app=$2 module=$3 name=$4 area=${2#mishka_}
 valid_names
 
