@@ -52,6 +52,7 @@ errors, processes, telemetry, testing and performance.
 | [agents/domain.md](agents/domain.md) | glossary and decisions, how to use them |
 | [agents/insider.md](agents/insider.md) | watching a running node |
 | [agents/recon.md](agents/recon.md) | one question to a running node, the calls of a function |
+| [agents/debugging-tools.md](agents/debugging-tools.md) | which tool for which problem: insider, recon, PhoenixReplay, LiveDebugger, Argus |
 | [agents/issue-tracker.md](agents/issue-tracker.md) | GitHub issues |
 | [agents/triage-labels.md](agents/triage-labels.md) | labels |
 

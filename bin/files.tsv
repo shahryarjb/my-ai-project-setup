@@ -144,6 +144,7 @@ fit	docs/adr/README.md
 copy	docs/adr/adr-template.md
 fit	docs/agents/admin-pages.md
 fit	docs/agents/ash.md
+copy	docs/agents/debugging-tools.md
 copy	docs/agents/domain.md
 fit	docs/agents/events-and-plugins.md
 fit	docs/agents/extension-wiring.md

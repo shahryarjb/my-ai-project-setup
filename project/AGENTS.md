@@ -44,7 +44,7 @@ put right. A decision here that names the owner and a date stands over the skill
 | review a change | `docs/REVIEW.md` |
 | read, make or label an issue | `docs/agents/issue-tracker.md`, `docs/agents/triage-labels.md` |
 | look for a word or a decision | `GLOSSARY.md`, `docs/adr/README.md` (`docs/agents/domain.md` says how) |
-| watch a running node; meet a page that hangs, a job that stalls or a message that never comes; memory or CPU that grows | `docs/agents/insider.md` to record it, `docs/agents/recon.md` to ask one question or see the calls of a function |
+| watch a running node; meet a page that hangs, a job that stalls or a message that never comes; memory or CPU that grows | `docs/agents/insider.md` to record it, `docs/agents/recon.md` to ask one question or see the calls of a function; `docs/agents/debugging-tools.md` for a page that breaks on a click, and to look for deadlocks and races |
 | touch a UI kit component | the usage rules of [Mishka Chelekom](https://github.com/mishka-group/mishka_chelekom/blob/master/usage-rules.md) |
 | change the shared CI or release a package | `.claude/skills/mishka-ci/`, `.claude/skills/mishka-release/` |
 

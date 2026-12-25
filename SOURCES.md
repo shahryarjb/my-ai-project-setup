@@ -44,6 +44,7 @@ The files as they were when this repo was filled. A commit does not change, so t
 | `FRICTION.md`, `TODO.md` | the rules of the two files, with an empty table | - |
 | `.githooks/pre-push`; lines in `AGENTS.md`, `errors.md`, `processes.md`, `performance.md`, `REVIEW.md`, `adr/README.md` | ideas from [mob](https://github.com/GenericJam/mob) (MIT), own words, tried before written (2026-12-25) | - |
 | `erlfmt` in `mix.exs.parts` and the commit hook | new (2026-12-25, asked by the owner) | - |
+| `project/docs/agents/debugging-tools.md` | new (2026-12-25): from the tools' own docs, each tried in a small app and Argus on our code | - |
 | `project/docs/agents/recon.md` | new (2026-12-25): from recon's own docs, every call tried on a node | - |
 | `project/docs/STRUCTURE.md` | new (2026-12-25): the repos from their `mix.exs` and GitHub pages, the tree from Automation, Commerce, Blog, Document and the core, compared line by line | - |
 | `project/docs/principles/` | the general parts of the `mishka-code-design` skill and of `AGENTS.md`, moved word for word; `data.md`, `performance.md` and the first five lines of `errors.md` are new, from Elixir's own anti-pattern pages and our rules (2026-12-25) | - |
