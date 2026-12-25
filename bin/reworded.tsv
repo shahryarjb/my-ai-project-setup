@@ -181,4 +181,4 @@ guarded struct, docs/agents/guarded-struct.md in an extension.	project/docs/prin
 before writing elixir, phoenix, liveview, ash or any extension code, r	project/docs/principles/libraries.md	it now says what holds in every repo
 a function written the same way in two modules moves to helpers.ex of 	project/docs/principles/simplicity.md	it now says what holds in every repo
 the commit hook checks it.	project/docs/principles/style.md	it now says what holds in every repo
-names are :mishka cms, :{{area}} <area , \x{2026} ;	project/docs/principles/telemetry.md	it now says what holds in every repo
+names are :mishka cms, :{{area}}	project/docs/principles/telemetry.md	it now says what holds in every repo
