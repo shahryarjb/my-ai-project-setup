@@ -9,4 +9,13 @@
 5. **Slow work leaves the request.** A call to the outside, a file or a mail is a job; the person sees that it is under way.
 6. **A cache comes last**, after the query is right, and with it the line that says what clears it.
 
+## Before you trust a number
+
+- **Say first which result would change your decision.** Then run each side at least five times, in turns, and give the median and
+  the range. A gap smaller than the range is no difference.
+- **Name what limits it**: the query, one process, the CPU, the network. Without that you do not know what you measured.
+- **Did the work happen?** Count errors and look at the result. A refusal, a cache hit or a stream nobody reads is fast too.
+- **Is it like production?** The same data size, the pool, a compiled release or `MIX_ENV=prod`, no code reloader.
+- **Does it matter to a person?** Give the whole request beside the part: a part that is 1% of it can win 1%.
+
 Not when: code that runs once a day on few rows. There the plain version stays.

@@ -1,5 +1,6 @@
 copy	.claude/hooks/block-dangerous-git.sh
 copy	.claude/settings.json
+copy	.claude/skills/blast-radius/SKILL.md
 copy	.claude/skills/claude-handoff/SKILL.md
 copy	.claude/skills/claude-handoff/agents/openai.yaml
 copy	.claude/skills/code-review/SKILL.md
@@ -154,6 +155,7 @@ copy	docs/agents/jobs-that-run-twice.md
 fit	docs/agents/mail.md
 fit	docs/agents/numbers.md
 fit	docs/agents/outside-calls.md
+copy	docs/agents/recon.md
 fit	docs/agents/settings.md
 fit	docs/agents/tables-and-forms.md
 fit	docs/agents/testing.md

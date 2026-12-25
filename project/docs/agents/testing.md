@@ -12,7 +12,7 @@
 
 - Every control has a `data-testid`.
 - When a page hangs, a job stalls or a test waits on a message that never comes, watch the running node
-  before guessing: [insider.md](insider.md).
+  before guessing: [insider.md](insider.md), or [recon.md](recon.md) for one question.
 
 ## A structure that helps build the feature
 

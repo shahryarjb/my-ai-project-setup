@@ -37,13 +37,14 @@ put right. A decision here that names the owner and a date stands over the skill
 | write a test | `docs/agents/testing.md` |
 | fire or add an event | `docs/agents/events-and-plugins.md`, `usage-rules/events.md` |
 | write a plugin, or let another extension reach this one | `docs/agents/writing-a-plugin.md` |
+| change something other code or another repo leans on | `.claude/skills/blast-radius/SKILL.md` |
 | see a change working as a person would | `.claude/skills/verify/SKILL.md` |
 | use a library | its usage rules, linked in `dependency-rules.md` |
 | commit, open an issue or a PR, hand over | `docs/contracts.md` |
 | review a change | `docs/REVIEW.md` |
 | read, make or label an issue | `docs/agents/issue-tracker.md`, `docs/agents/triage-labels.md` |
 | look for a word or a decision | `GLOSSARY.md`, `docs/adr/README.md` (`docs/agents/domain.md` says how) |
-| watch a running node; meet a page that hangs, a job that stalls or a message that never comes | `docs/agents/insider.md` |
+| watch a running node; meet a page that hangs, a job that stalls or a message that never comes; memory or CPU that grows | `docs/agents/insider.md` to record it, `docs/agents/recon.md` to ask one question or see the calls of a function |
 | touch a UI kit component | the usage rules of [Mishka Chelekom](https://github.com/mishka-group/mishka_chelekom/blob/master/usage-rules.md) |
 | change the shared CI or release a package | `.claude/skills/mishka-ci/`, `.claude/skills/mishka-release/` |
 

@@ -10,7 +10,7 @@ One-time per clone: `git config core.hooksPath .githooks`.
 |---|---|---|
 | Dangerous git | `.claude/hooks/block-dangerous-git.sh` | push, hard reset, clean, forced branch delete by an agent. It matches text: the rule is what holds |
 | Not to be undone | `permissions` in `.claude/settings.json` | a forced push, a lost stash, a Hex release, an edit of a generated migration, a read of a `.env` file; a PR merge asks |
-| Commit hook | `.githooks/pre-commit` | format and `credo --strict` on staged files |
+| Commit hook | `.githooks/pre-commit` | format and `credo --strict` on staged files; `mix erlfmt --check` on staged Erlang files, which `mix ci` does not run |
 | Audit | `mix hex.audit`, `mix deps.audit`, `mix deps.unlock --check-unused` | retired or vulnerable packages, unused locks |
 | Compile | `mix compile --warnings-as-errors` | every warning |
 | Format | `mix format --check-formatted` | style drift |

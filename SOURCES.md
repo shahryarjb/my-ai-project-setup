@@ -20,6 +20,8 @@ The files as they were when this repo was filled. A commit does not change, so t
 | Here | From | Commit |
 |---|---|---|
 | `project/.claude/skills/` (all but those below), and the nine of Matt Pocock's in `optional/` | C | `a0558e51` |
+| the skills of Matt Pocock, in both folders | brought to [mattpocock/skills](https://github.com/mattpocock/skills) at `688f28b` (2026-12-23); only `domain-modeling/ADR-FORMAT.md` is ours | - |
+| `project/.claude/skills/blast-radius/`, the second half of `principles/performance.md` | our words; the ideas are from `blast-radius` and `benchmark-checklist` of Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT) | - |
 | `project/.claude/skills/mishka-code-design/` | C, with two general sentences restored from A | `a0558e51`, `0bf3ec67` |
 | `project/.claude/skills/mishka-localize-image/` | C, with one sentence made product-free | `a0558e51` |
 | `project/.claude/skills/domain-modeling/`, `verify/` | generic wording; `ADR-FORMAT.md` points to the ADR template | - |
@@ -40,6 +42,8 @@ The files as they were when this repo was filled. A commit does not change, so t
 | `docs/agents/writing-a-plugin.md` | C's `docs/plugins/README.md` and `usage-rules.md`; A's `docs/plugin-in-one-page.md` | `a0558e51`, `0bf3ec67` |
 | `docs/handoffs/README.md`, `GLOSSARY.md`, `usage-rules*`, `dependency-rules.md` | skeletons written from C and A | - |
 | `FRICTION.md`, `TODO.md` | the rules of the two files, with an empty table | - |
+| `erlfmt` in `mix.exs.parts` and the commit hook | new (2026-12-25, asked by the owner) | - |
+| `project/docs/agents/recon.md` | new (2026-12-25): from recon's own docs, every call tried on a node | - |
 | `project/docs/STRUCTURE.md` | new (2026-12-25): the repos from their `mix.exs` and GitHub pages, the tree from Automation, Commerce, Blog, Document and the core, compared line by line | - |
 | `project/docs/principles/` | the general parts of the `mishka-code-design` skill and of `AGENTS.md`, moved word for word; `data.md`, `performance.md` and the first five lines of `errors.md` are new, from Elixir's own anti-pattern pages and our rules (2026-12-25) | - |
 | `optional/commercial-license/`, `LICENSES/LicenseRef-Mishka-Commercial.txt` | the owner's own licence text, taken in at their word (2026-12-25) | - |

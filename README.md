@@ -42,7 +42,7 @@ that differ: a better general line comes here first.
 
 | Folder | What | Use |
 |---|---|---|
-| `project/` | everything a project gets, at the same paths: `AGENTS.md`, 31 skills, principles, guides, hooks, CI, Credo checks | copied by `bin/setup` |
+| `project/` | everything a project gets, at the same paths: `AGENTS.md`, 32 skills, principles, guides, hooks, CI, Credo checks | copied by `bin/setup` |
 | `optional/` | the commercial licence, nine skills for work that is not code, Jido, money and payments, a design folder, commits on `master` | copied by hand when it fits |
 | `decisions/` | 11 decisions that hold for any extension | read, or copied as an ADR |
 | `bin/files.tsv` | each file: copy as it is, fit to the project, or optional | read by `bin/check` |

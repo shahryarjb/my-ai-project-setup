@@ -86,3 +86,91 @@ installed extensions matches the host's lib/{{app}}/provision.ex manif	project/d
 page parts, settings, seed lib/{{app}}/<area / page/ one page's own fo	project/docs/STRUCTURE.md	compared with the repos (2026-12-25): the tree has one page, and folders were added
 the link and every page's gate lib/{{app}} web/live/admin/dashboard/<p	project/docs/STRUCTURE.md	compared with the repos (2026-12-25): the tree has one page, and folders were added
 plugincase, factory lib/{{app}}/dev/ generator (ash.generator) and see	project/docs/STRUCTURE.md	compared with the repos (2026-12-25): the tree has one page, and folders were added
+most paths run along one main flow , and two on-ramps merge onto it.	optional/.claude/skills/ask-matt/SKILL.md	reworded by Matt Pocock, 688f28b
+each ticket is self-contained, so the last one's context is disposable	optional/.claude/skills/ask-matt/SKILL.md	reworded by Matt Pocock, 688f28b
+each /implement then starts fresh, working from the ticket.	optional/.claude/skills/ask-matt/SKILL.md	reworded by Matt Pocock, 688f28b
+glossary.md is the canonical language for this teaching workspace.	SOURCES.md	a file Matt Pocock took out
+all explainers, exercises, and learning records should adhere to its t	SOURCES.md	a file Matt Pocock took out
+building it is itself part of learning:	SOURCES.md	a file Matt Pocock took out
+compressing a concept into a tight definition is evidence the user und	SOURCES.md	a file Matt Pocock took out
+{one or two sentence description of the topic this glossary covers.}	SOURCES.md	a file Matt Pocock took out
+muscle growth driven by mechanical tension and metabolic stress over r	SOURCES.md	a file Matt Pocock took out
+systematically increasing the demand on a muscle over time, via load,	SOURCES.md	a file Matt Pocock took out
+pushing harder, levelling up	SOURCES.md	a file Matt Pocock took out
+rpe (rate of perceived exertion) :	SOURCES.md	a file Matt Pocock took out
+a 1–10 self-rating of how hard a set felt, where 10 is failure and 8 m	SOURCES.md	a file Matt Pocock took out
+effort score, intensity rating	SOURCES.md	a file Matt Pocock took out
+add a term only when the user understands it. the glossary is a record	SOURCES.md	a file Matt Pocock took out
+if the user has just been introduced to a concept, wait until they can	SOURCES.md	a file Matt Pocock took out
+be opinionated. when several words exist for the same concept, pick th	SOURCES.md	a file Matt Pocock took out
+this is how language compresses.	SOURCES.md	a file Matt Pocock took out
+keep definitions tight. one or two sentences.	SOURCES.md	a file Matt Pocock took out
+define what the term is, not what it does or how to do it.	SOURCES.md	a file Matt Pocock took out
+use the glossary's own terms inside definitions. once a term is in the	SOURCES.md	a file Matt Pocock took out
+this is what makes complex terms easier to grasp later.	SOURCES.md	a file Matt Pocock took out
+group under subheadings when natural clusters emerge (e.g.	SOURCES.md	a file Matt Pocock took out
+a flat list is fine when terms cohere.	SOURCES.md	a file Matt Pocock took out
+flag ambiguities explicitly. if a term is used loosely in the wider fi	SOURCES.md	a file Matt Pocock took out
+"in this workspace, 'set' always means a working set;	SOURCES.md	a file Matt Pocock took out
+warm-ups are tracked separately."	SOURCES.md	a file Matt Pocock took out
+revise as understanding deepens. a definition the user wrote in week o	SOURCES.md	a file Matt Pocock took out
+do not leave stale entries.	SOURCES.md	a file Matt Pocock took out
+anything already captured tersely in glossary.md as a term definition.	optional/.claude/skills/teach/LEARNING-RECORD-FORMAT.md	reworded by Matt Pocock, 688f28b
+two-axis review of the diff between head and a fixed point the user su	project/.claude/skills/code-review/SKILL.md	reworded by Matt Pocock, 688f28b
+capture the diff command once:	project/.claude/skills/code-review/SKILL.md	reworded by Matt Pocock, 688f28b
+git diff <fixed-point ...head (three-dot, so the comparison is against	project/.claude/skills/code-review/SKILL.md	reworded by Matt Pocock, 688f28b
+also note the list of commits via git log <fixed-point ..head --onelin	project/.claude/skills/code-review/SKILL.md	reworded by Matt Pocock, 688f28b
+the full diff command and commit list.	project/.claude/skills/code-review/SKILL.md	reworded by Matt Pocock, 688f28b
+the diff command and commit list.	project/.claude/skills/code-review/SKILL.md	reworded by Matt Pocock, 688f28b
+spawn 3+ sub-agents in parallel.	project/.claude/skills/codebase-design/DESIGN-IT-TWICE.md	reworded by Matt Pocock, 688f28b
+a request for payment sent to a customer after delivery.	project/.claude/skills/domain-modeling/GLOSSARY-FORMAT.md	reworded by Matt Pocock, 688f28b
+a person or organization that places orders.	project/.claude/skills/domain-modeling/GLOSSARY-FORMAT.md	reworded by Matt Pocock, 688f28b
+most repos have a single context:	project/.claude/skills/domain-modeling/SKILL.md	reworded by Matt Pocock, 688f28b
+when a frontier question needs a fact from the environment (filesystem	project/.claude/skills/grilling/SKILL.md	reworded by Matt Pocock, 688f28b
+a running exploration is an unsettled prerequisite, so only the questi	project/.claude/skills/grilling/SKILL.md	reworded by Matt Pocock, 688f28b
+ask the rest of the frontier now.	project/.claude/skills/grilling/SKILL.md	reworded by Matt Pocock, 688f28b
+every branch of the design tree visited, nothing left silently assumed	project/.claude/skills/grilling/SKILL.md	reworded by Matt Pocock, 688f28b
+use implementer subagents to implement each ticket, each in its own wo	project/.claude/skills/implement-spec/SKILL.md	reworded by Matt Pocock, 688f28b
+fix all issues raised by the code review in a single implementer subag	project/.claude/skills/implement-spec/SKILL.md	reworded by Matt Pocock, 688f28b
+if a draft pr exists, mark it ready for review.	project/.claude/skills/implement-spec/SKILL.md	reworded by Matt Pocock, 688f28b
+if the user passes a ticket reference, fetch it from the issue tracker	project/.claude/skills/implement/SKILL.md	reworded by Matt Pocock, 688f28b
+once done, call the skill tool with "code-review" to review the work.	project/.claude/skills/implement/SKILL.md	reworded by Matt Pocock, 688f28b
+prose is sparse, plain, and uses the glossary terms (from the /codebas	project/.claude/skills/improve-codebase-architecture/HTML-REPORT.md	reworded by Matt Pocock, 688f28b
+plain english, concise, but the architectural nouns and verbs come str	project/.claude/skills/improve-codebase-architecture/HTML-REPORT.md	reworded by Matt Pocock, 688f28b
+if a term isn't in the /codebase-design glossary, reach for one that i	project/.claude/skills/improve-codebase-architecture/HTML-REPORT.md	reworded by Matt Pocock, 688f28b
+then spawn a sub-agent to walk the codebase.	project/.claude/skills/improve-codebase-architecture/SKILL.md	reworded by Matt Pocock, 688f28b
+use glossary.md vocabulary for the domain, and the /codebase-design vo	project/.claude/skills/improve-codebase-architecture/SKILL.md	reworded by Matt Pocock, 688f28b
+once the user picks a candidate, call the skill tool with "grilling" t	project/.claude/skills/improve-codebase-architecture/SKILL.md	reworded by Matt Pocock, 688f28b
+side effects happen inline as decisions crystallize;	project/.claude/skills/improve-codebase-architecture/SKILL.md	reworded by Matt Pocock, 688f28b
+call the skill tool with "domain-modeling" to keep the domain model cu	project/.claude/skills/improve-codebase-architecture/SKILL.md	reworded by Matt Pocock, 688f28b
+"does this logic / state model feel right?" → logic.md (logic.md).	project/.claude/skills/prototype/SKILL.md	reworded by Matt Pocock, 688f28b
+build a single shareable html file (free-play buttons plus tabbed guid	project/.claude/skills/prototype/SKILL.md	reworded by Matt Pocock, 688f28b
+"what should this look like?" → ui.md (ui.md).	project/.claude/skills/prototype/SKILL.md	reworded by Matt Pocock, 688f28b
+generate several radically different ui variations on a single route,	project/.claude/skills/prototype/SKILL.md	reworded by Matt Pocock, 688f28b
+call the skill tool with writing-for-agents for the writing style guid	project/.claude/skills/retro/SKILL.md	reworded by Matt Pocock, 688f28b
+a pnpm-workspace.yaml , a workspaces field in package.json , or a popu	project/.claude/skills/setup-matt-pocock-skills/SKILL.md	reworded by Matt Pocock, 688f28b
+these are present only in a genuinely large multi-package repo;	project/.claude/skills/setup-matt-pocock-skills/SKILL.md	reworded by Matt Pocock, 688f28b
+their absence means single-context, which is almost every repo.	project/.claude/skills/setup-matt-pocock-skills/SKILL.md	reworded by Matt Pocock, 688f28b
+skip the section entirely when exploration already settled it (section	project/.claude/skills/setup-matt-pocock-skills/SKILL.md	reworded by Matt Pocock, 688f28b
+leave it off and don't raise it:	project/.claude/skills/setup-matt-pocock-skills/SKILL.md	reworded by Matt Pocock, 688f28b
+offer multi-context (a root glossary-map.md pointing to per-context gl	project/.claude/skills/setup-matt-pocock-skills/SKILL.md	reworded by Matt Pocock, 688f28b
+tell the user the setup is complete and which engineering skills will	project/.claude/skills/setup-matt-pocock-skills/SKILL.md	reworded by Matt Pocock, 688f28b
+gh issue close <number --comment "..."	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-github.md	reworded by Matt Pocock, 688f28b
+gh pr view <number --comments and gh pr diff <number for the diff.	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-github.md	reworded by Matt Pocock, 688f28b
+add an edge with gh api --method post repos/<owner /<repo /issues/<chi	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-github.md	reworded by Matt Pocock, 688f28b
+github reports issue dependencies summary.blocked by (open blockers on	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-github.md	reworded by Matt Pocock, 688f28b
+list the map's open children ( gh issue list --state open , scoped to	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-github.md	reworded by Matt Pocock, 688f28b
+gh issue comment <n --body "<answer " , then gh issue close <n , then	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-github.md	reworded by Matt Pocock, 688f28b
+use glab mr create , glab mr view , glab mr note , etc., the same shap	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md	reworded by Matt Pocock, 688f28b
+glab mr list -f json , then keep only mrs whose author is not a projec	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md	reworded by Matt Pocock, 688f28b
+glab mr note , glab mr update --label / --unlabel , glab mr close .	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md	reworded by Matt Pocock, 688f28b
+an issue carrying part of <map at the top of its description and label	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md	reworded by Matt Pocock, 688f28b
+glab issue list -o json scoped to the map's children, drop any with an	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md	reworded by Matt Pocock, 688f28b
+glab issue note <n --message "<answer " , then glab issue close <n , t	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-gitlab.md	reworded by Matt Pocock, 688f28b
+resolved , then append a context pointer (gist + link) to the map's de	project/.claude/skills/setup-matt-pocock-skills/issue-tracker-local.md	reworded by Matt Pocock, 688f28b
+a reference to the parent issue on the tracker (if the source was an e	project/.claude/skills/to-tickets/SKILL.md	reworded by Matt Pocock, 688f28b
+raise the fidelity of the discussion by making a cheap, rough, concret	project/.claude/skills/wayfinder/SKILL.md	reworded by Matt Pocock, 688f28b
+fire the research subagents. for each research ticket you just created	project/.claude/skills/wayfinder/SKILL.md	reworded by Matt Pocock, 688f28b
+otherwise take the first frontier ticket in order.	project/.claude/skills/wayfinder/SKILL.md	reworded by Matt Pocock, 688f28b
+post the answer as a resolution comment , close the issue, and append	project/.claude/skills/wayfinder/SKILL.md	reworded by Matt Pocock, 688f28b
+meet a page that hangs, a job that stalls or a message that never come	project/AGENTS.md	recon or erlfmt was added to the sentence

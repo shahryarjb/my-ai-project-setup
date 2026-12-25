@@ -49,3 +49,8 @@ The code style is the `mishka-code-design` skill, always: its `SKILL.md` and the
 writing or changing any Elixir here, even a small fix. An old comment is put right when its code changes anyway, not in a sweep.
 The skill is a copy of the shared one and holds everything of the core's and the other extensions'; when a newer copy lands in
 any public Mishka repo, bring it here in its own commit, with no private repository named.
+
+## Erlang
+
+Write Elixir. An `.erl` file in `src/` is for what only Erlang can do, and its moduledoc says what that is. Format it with
+`mix erlfmt --write src/<file>.erl`; the commit hook checks it.
