@@ -2,7 +2,7 @@
 
 The full gate is `mix ci` (it runs in the test env; the steps are the `ci` alias of `mix.exs`). CI on GitHub
 (`.github/workflows/ci.yml`) runs the same steps as separate jobs through the shared Mishka workflow (see
-`.claude/skills/mishka-ci/`). No rule a tool holds is repeated in `AGENTS.md`.
+`.claude/skills/mishka-ci/`). <!-- FIT: read the inputs of ci.yml and say which steps only `mix ci` runs --> No rule a tool holds is repeated in `AGENTS.md`.
 
 One-time per clone: `git config core.hooksPath .githooks`.
 

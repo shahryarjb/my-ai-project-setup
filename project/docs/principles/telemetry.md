@@ -38,7 +38,7 @@ has nothing to wait on, adding the event is the fix.
 
 Hard rule 20 in full. **Telemetry wherever it helps, the mishka_installer way**: every step a person or an operator may want to watch, count
 or alert on emits a `:telemetry` event, a span for work that takes time and an event for a moment, so others build their
-own tools on it. Names are `[:mishka_cms, :{{AREA}}_<area>, …]`; metadata names the subject and the cause, never a secret,
+own tools on it. Names are the ones of "Names" above (`[:mishka_cms, :<repo>_<area>, …]` in an extension of the CMS, `[:<library>, …]` in a library); metadata names the subject and the cause, never a secret,
 a body or personal data; the moduledoc of the emitting module lists it under "Telemetry", and a test attaches to it. A new
 feature without its events is not finished. Work that takes time is a job, a piece, a request or a publish; a moment
 is a wait opened, a plugin refused or a limit reached.

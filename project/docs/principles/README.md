@@ -1,6 +1,6 @@
 # Principles: how we write Elixir
 
-What holds in any Elixir project of ours, one topic a page. How it is done in a CMS extension is in `docs/agents/`.
+What holds in any Elixir project of ours, one topic a page. How it is done in this repo is in `docs/agents/`.
 Read the one page your task needs, not all of them.
 
 | Before you | Read |

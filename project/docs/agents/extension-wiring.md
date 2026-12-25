@@ -129,7 +129,8 @@ def call(%{items: items} = data), do: {:reply, %{data | items: items ++ @items}}
   (`mishka_commerce/test/mishka_commerce/areas_test.exs`).
 - A page under a parent the reader may not open moves up, in the parent's place (core after 0.0.10). So a page asks
   for its own permission alone, never for its parent's too.
-- Each page reads its own gate from here:
+- `MishkaCmsCore.Sidebar.PageGuard`, which `ExtensionLiveView` attaches, already refuses a page whose entry the reader may not open, and a
+  page with no entry at all. A page that needs a second look at its gate reads it from here too:
 
   ```elixir
   on_mount {MishkaCmsCore.LiveUserAuth,

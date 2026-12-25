@@ -3,14 +3,16 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 #
-# bin/check <folder> [app Module "Name"]
+# bin/check [--library] <folder> [app Module "Name"]
 # Names the files of project/ that <folder> misses, and the shared ones that differ. Changes nothing.
 # Exit status: 0 nothing missing or differing, 1 something is, 2 wrong use.
 
 set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
 
-[[ $# -eq 1 || $# -eq 4 ]] || { echo 'usage: bin/check <folder> [app Module "Name"]' >&2; exit 2; }
+library_option "$@"
+[[ $profile == extension ]] || shift
+[[ $# -eq 1 || $# -eq 4 ]] || { echo 'usage: bin/check [--library] <folder> [app Module "Name"]' >&2; exit 2; }
 target=$1
 [[ -d $target ]] || { echo "no such folder: $target" >&2; exit 2; }
 

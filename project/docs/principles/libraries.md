@@ -4,7 +4,7 @@
 
 - **Read the newest docs first**: before writing Elixir, Phoenix, LiveView, Ash or any extension
   code, read the docs of the version in `mix.lock` (its usage rules,
-  `mix usage_rules.search_docs <query> -p <package>`, hexdocs.pm). Never write an API from memory. The package's usage rules are in
+  hexdocs.pm, and `mix usage_rules.search_docs <query> -p <package>` where `usage_rules` is a dependency). Never write an API from memory. The package's usage rules are in
   `deps/<package>/usage-rules.md` and `usage-rules/`.
 - **Read the library's source before writing a helper for it**: before any helper, wrapper, query, worker, check or plugin
   around a library, look in `deps/<pkg>` and its companions (Oban Web and Oban's plugins for Oban, the Ash extensions and their guides for Ash, Phoenix, LiveView, Req)

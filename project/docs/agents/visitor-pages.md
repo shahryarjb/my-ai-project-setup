@@ -8,7 +8,7 @@ installer. Read this before a visitor sees anything of {{NAME}}. The ones to rea
 
 ## What the CMS has
 
-Hard rule 30 in full. **Use what the CMS has** the log is Activity, notices go through
+Hard rule 30 in full. **Use what the CMS has**: the log is Activity, notices go through
 `MishkaCmsCore.Notify.deliver/2`, emails through `MishkaCmsCore.Mail`, the Overview cards are
 `MishkaCmsCore.Dashboard.Widget` widgets, people and permissions are the CMS's. A public page is
 kit components on an installer-made CMS page, never a public LiveView nor a controller that
@@ -29,6 +29,7 @@ each with its reason, is held by a test.
 
 ## Change a block
 
+<!-- FIT: where the source of a block stands; `priv/kit_src/` is Mishka Commerce's -->
 1. Edit its source in `priv/kit_src/<name>/`: `template.heex` or `component.json` (what an owner may set, in `attrs`).
 2. The build task of the kit writes the bundle, `priv/cms_ui_kits/<app>.json`. Never edit that file.
 3. A new sentence is `t("...")` in English, and nothing more: a site gets a row for it in each
@@ -36,7 +37,7 @@ each with its reason, is held by a test.
 4. A site that is there keeps its own block until its owner takes the new one, in the CMS's own window
    "check and repair". A block somebody edited is changed only when they tick it.
 
-A block has no rule and no query. When one needs a new fact, the item it is given gets it. A block of a plugin draws nothing
+A block has no rule and no query. (A live block is the exception: it reads its rows itself, as the visitor.) When one needs a new fact, the item it is given gets it. A block of a plugin draws nothing
 while its plugin is off.
 
 ## In which language

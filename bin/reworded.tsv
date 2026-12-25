@@ -176,3 +176,14 @@ post the answer as a resolution comment , close the issue, and append	project/.c
 meet a page that hangs, a job that stalls or a message that never come	project/AGENTS.md	recon or erlfmt was added to the sentence
 personal data, a token or a key in a log, error, telemetry or job argu	project/docs/REVIEW.md	the sentence got an addition: crash logs, the push hook
 work passed on │ └── review.md contracts.md guardrails.md ├── .claude/	project/docs/STRUCTURE.md	the sentence got an addition: crash logs, the push hook
+use what the cms has the log is activity, notices go through mishkacms	project/docs/agents/visitor-pages.md	it now says what holds in every repo
+guarded struct, docs/agents/guarded-struct.md in an extension.	project/docs/principles/data.md	it now says what holds in every repo
+before writing elixir, phoenix, liveview, ash or any extension code, r	project/docs/principles/libraries.md	it now says what holds in every repo
+a function written the same way in two modules moves to helpers.ex of 	project/docs/principles/simplicity.md	it now says what holds in every repo
+the commit hook checks it.	project/docs/principles/style.md	it now says what holds in every repo
+names are :mishka cms, :{{area}}	project/docs/principles/telemetry.md	it now says what holds in every repo
+how it is done in a cms extension is in docs/agents/	project/docs/principles/README.md	it now says what holds in every repo
+keep this sentence only when the repo is private:	project/docs/agents/words.md	the core no longer has that task
+-- this repo is private, so never pass its path to mix mishka cms core.gettext.extensions	project/docs/agents/words.md	the core no longer has that task
+it writes our messages into the core's public .pot files.	project/docs/agents/words.md	the core no longer has that task
+each page reads its own gate from here:	project/docs/agents/extension-wiring.md	the core's PageGuard gates each page already

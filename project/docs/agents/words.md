@@ -42,7 +42,6 @@ sentence. Messages are MessageFormat 2; text that is stored or leaves a page is
 `MishkaCmsCore.Localized.plain/3`; a permission name is written whole. **An extension brings
 English alone**: no text in another language in `lib` or `priv`.
 The site translates it: a visitor's words on the CMS page Translations, the rest in its own catalogue, gathered by
-`mix mishka_cms_core.gettext.collect`. <!-- FIT: keep this sentence only when the repo is private: --> This repo is private, so never pass its path to `mix mishka_cms_core.gettext.extensions`: it writes our messages into the core's public
-`.pot` files. Placeholders, plurals, stored text, permission names and other processes. The way for each kind of text: `docs/agents/words.md`.
+`mix mishka_cms_core.gettext.collect`. Placeholders, plurals, stored text, permission names and other processes. The way for each kind of text: `docs/agents/words.md`.
 
 <!-- FIT: the words of this project that need care -->

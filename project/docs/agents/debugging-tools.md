@@ -1,5 +1,7 @@
 # Which tool for which problem
 
+<!-- FIT: say which of these tools mix.exs has; a missing one is a line of TODO.md. A library with no process has no such page -->
+
 A log line, a test that goes red and `dbg/1` come first. When they do not show the cause, take one tool from here, for one question.
 Each was tried on 2026-12-25; the versions are in the text.
 

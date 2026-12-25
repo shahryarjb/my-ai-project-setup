@@ -1,7 +1,7 @@
 version = 1
 
 [[annotations]]
-path = ["**/*.md", "**/*.json", "**/*.yml", "**/*.toml", "**/*.tsv", "REUSE.toml", ".gitignore", "project/**", "optional/**", "LICENSES/**"]
+path = ["**/*.md", "**/*.json", "**/*.yml", "**/*.toml", "**/*.tsv", "REUSE.toml", ".gitignore", "project/**", "library/**", "optional/**", "LICENSES/**"]
 precedence = "closest"
 SPDX-FileCopyrightText = "2026 Mishka Group contributors <https://github.com/shahryarjb/my-ai-project-setup/graphs/contributors>"
 SPDX-License-Identifier = "Apache-2.0"
