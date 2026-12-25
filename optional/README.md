@@ -11,3 +11,4 @@ Copy one only when its line is true of the project. `bin/setup` copies none of t
 | `rules/commits-to-master.md` | the owner says, in writing, that this repo takes commits on `master` with no PR | replace the branch and PR rule of `AGENTS.md` and `docs/contracts.md` |
 | `docs/agents/test-kit.md`, `test/credo/render_async.ex` | the project ships a test kit and has admin pages | copy both, add the check to `.credo.exs` |
 | `.github/workflows/masters.yml`, `.github/actions/beside-masters/` | the project must be tried against the `master` of its sibling packages before a release | copy both and name the siblings |
+| `commercial-license/` | the extension is sold, not open source | follow its README; without it a project is Apache-2.0 |

@@ -31,6 +31,7 @@ written without any product's words, taken from the Mishka extensions as of 2026
 | `docs/handoffs/README.md`, `GLOSSARY.md`, `usage-rules*`, `dependency-rules.md` | skeletons written from C and A | - |
 | `FRICTION.md`, `TODO.md` | the rules of the two files, with an empty table | - |
 | `reference/` | the AI files of A, C and H as they were; `reference/README.md` has the commits | - |
+| `optional/commercial-license/`, `LICENSES/LicenseRef-Mishka-Commercial.txt` | the owner's own licence text, taken in at their word (2026-12-25) | - |
 | `optional/.claude/skills/jido/`, `docs/agents/jido.md`, `rules/mcp-and-jido.md` | A (rules 9, 20, 21, 27, 28) | `0bf3ec67` |
 | `optional/docs/agents/test-kit.md`, `money.md`, `test/credo/render_async.ex`, `rules/`, `masters.yml`, `beside-masters` | C; one kit paragraph from A | `a0558e51`, `0bf3ec67` |
 | `decisions/` | rewritten from C's `docs/adr/`, each links its source | `a0558e51` |

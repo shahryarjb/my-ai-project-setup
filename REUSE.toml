@@ -23,3 +23,10 @@ path = ["project/.claude/skills/elixir/**", "optional/.claude/skills/jido/**"]
 precedence = "override"
 SPDX-FileCopyrightText = "Jidoka Labs"
 SPDX-License-Identifier = "Apache-2.0"
+
+# The licence of the extensions that are sold. Only this text is under it, nothing else here.
+[[annotations]]
+path = ["optional/commercial-license/commercial.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Mishka Software Group"
+SPDX-License-Identifier = "LicenseRef-Mishka-Commercial"

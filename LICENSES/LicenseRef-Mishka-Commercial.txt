@@ -1,0 +1,94 @@
+Mishka File Seller Commercial License
+
+Copyright (c) 2026 Mishka Software Group. All rights reserved.
+
+This is a draft. It has not been checked by a lawyer yet.
+
+1. Definitions
+
+"Software" means Mishka File Seller: its source code, documentation and every
+update the Licensor delivers to the Licensee.
+
+"Licensor" means Mishka Software Group.
+
+"Licensee" means the person or company that bought a license for the Software.
+
+"End Product" means a website or application that the Licensee builds and runs
+for itself or for a Client, in which the Software is one part.
+
+"Client" means a person or company for whom the Licensee builds an End Product.
+
+2. What you may do
+
+The Licensor grants the Licensee a lifetime, worldwide, non-exclusive,
+non-transferable license to:
+
+  a. install and use the Software on any number of the Licensee's own websites
+     and applications;
+  b. install and use the Software in End Products the Licensee builds for
+     Clients, for any number of Clients;
+  c. change the Software for those uses.
+
+3. Updates
+
+The Licensee receives every new version of the Software that the Licensor
+releases within six (6) months from the date of purchase. After those six
+months the Licensee keeps the right to use every version already received,
+for life, but receives no newer versions unless the Licensee buys a new
+license or an update period.
+
+4. What you may not do
+
+The Licensee may not:
+
+  a. sell, resell, rent, lease, sublicense, give away or share the Software, or
+     a changed copy of it, with anyone;
+  b. publish the Software or any part of its source code, including in a public
+     code repository, a package registry or a download site;
+  c. sell or offer the Software as part of a template, theme, starter kit,
+     library, plugin, extension or any other product whose main value is the
+     Software;
+  d. offer the Software as a service through which other people install or use
+     it on their own websites or applications;
+  e. remove or change the copyright and license notices in the Software.
+
+5. Clients
+
+When the Licensee delivers an End Product to a Client, the Client may use and
+change the Software only as part of that End Product. Points 4.a to 4.e apply
+to the Client as well. The Licensee makes sure the Client knows this.
+
+6. Ownership
+
+The Software is licensed, not sold. The Licensor keeps all rights, title and
+ownership of the Software. Every right not granted here is kept by the
+Licensor.
+
+7. Third-party software
+
+The Software uses open source libraries. Each of them is covered by its own
+license, which this license does not change.
+
+8. Termination
+
+If the Licensee breaks this license, the license ends at once without notice.
+The Licensee must then stop using the Software and delete every copy of it.
+
+9. No warranty
+
+The Software is provided "as is", without warranty of any kind, express or
+implied, including the warranties of merchantability, fitness for a
+particular purpose and non-infringement.
+
+10. Limitation of liability
+
+In no event will the Licensor be liable for any claim, damages or other
+liability, whether in contract, tort or otherwise, arising from or in
+connection with the Software or its use. If a court decides that the Licensor
+is liable anyway, the Licensor's total liability is limited to the amount the
+Licensee paid for the license.
+
+11. Governing law
+
+This license is governed by the laws of [COUNTRY TO BE FILLED IN BY THE
+LICENSOR]. Courts in [PLACE TO BE FILLED IN BY THE LICENSOR] decide any dispute.

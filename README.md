@@ -43,7 +43,7 @@ that differ: a better general line comes here first.
 | Folder | What | Use |
 |---|---|---|
 | `project/` | everything a project gets, at the same paths: `AGENTS.md`, 40 skills, guides, hooks, CI, Credo checks | copied by `bin/setup` |
-| `optional/` | Jido, money and payments, a design folder, commits on `master` | copied by hand when it fits |
+| `optional/` | the commercial licence, Jido, money and payments, a design folder, commits on `master` | copied by hand when it fits |
 | `decisions/` | 11 decisions that hold for any extension | read, or copied as an ADR |
 | `reference/` | the AI files of Automation, Commerce and the CMS as they were | only read |
 | `bin/files.tsv` | each file: copy as it is, fit to the project, or optional | read by `bin/check` |
@@ -55,4 +55,5 @@ that differ: a better general line comes here first.
 
 - `FRICTION.md` and `TODO.md` come with an empty table. Each project's agents fill their own; rows are never copied between projects.
 - To change a rule: edit `project/` or `optional/`, note it in `SOURCES.md` when it came from another repo, then bring it to each project.
+- Licence: a project is Apache-2.0. One that is sold takes Mishka's [commercial licence](optional/commercial-license/README.md).
 - This repo is public: nothing from a private project goes in.
