@@ -78,3 +78,11 @@ routes(:admin :public :api) sidebar menu.ex the "sidebar:menus" plugin	project/d
 the menu entry, and each page's permission written once live/admin/das	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
 tables and forms are mishka gervaz live/admin/dashboard/<page /index.h	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
 downloads, feeds, webhooks (routes(:api)) templates/ function componen	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+actions , calculations , changes , checks , embeddeds , fragments , mi	project/.claude/skills/mishka-code-design/references/structure.md	compared with the repos (2026-12-25): the tree has one page, and folders were added
+each area has its own resources/ with the folders, and its own workers	project/.claude/skills/mishka-code-design/references/structure.md	compared with the repos (2026-12-25): the tree has one page, and folders were added
+lib/{{app}}.ex {{module}}:	project/docs/STRUCTURE.md	compared with the repos (2026-12-25): the tree has one page, and folders were added
+the ash domain (mishkagervaz.domain, ashjsonapi.domain), use mishkager	project/docs/STRUCTURE.md	compared with the repos (2026-12-25): the tree has one page, and folders were added
+installed extensions matches the host's lib/{{app}}/provision.ex manif	project/docs/STRUCTURE.md	compared with the repos (2026-12-25): the tree has one page, and folders were added
+page parts, settings, seed lib/{{app}}/<area / page/ one page's own fo	project/docs/STRUCTURE.md	compared with the repos (2026-12-25): the tree has one page, and folders were added
+the link and every page's gate lib/{{app}} web/live/admin/dashboard/<p	project/docs/STRUCTURE.md	compared with the repos (2026-12-25): the tree has one page, and folders were added
+plugincase, factory lib/{{app}}/dev/ generator (ash.generator) and see	project/docs/STRUCTURE.md	compared with the repos (2026-12-25): the tree has one page, and folders were added

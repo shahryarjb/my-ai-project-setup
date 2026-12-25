@@ -31,29 +31,7 @@ page, a route, a menu entry or a plugin. Paths are in the `__extensions/` folder
 
 ## The modules
 
-```
-lib/{{APP}}.ex                      {{MODULE}}: the Ash domain (MishkaGervaz.Domain,
-                                    AshJsonApi.Domain), use MishkaGervaz.Messages
-lib/{{APP}}/application.ex          plugins/0 + start/2 (below)
-lib/{{APP}}/repo.ex                 AshPostgres.Repo; installed_extensions matches the host's
-lib/{{APP}}/provision.ex            manifest/0 + ensure!/3 through ExtensionProvision
-lib/{{APP}}/permissions.ex          the permission names, admin:dashboard:{{AREA}}:<area>
-lib/{{APP}}/events.ex               every "{{AREA}}:*" event name, written once
-lib/{{APP}}/plugin_run.ex           the one way a "{{AREA}}:*" event is fired
-lib/{{APP}}/plugin.ex, plugin/      how a plugin kind is built, and the kinds
-lib/{{APP}}/hooks/                  the hooks (use MishkaInstaller.Event.Hook): page parts,
-                                    settings, seed
-lib/{{APP}}/<area>/__page/          one page's own forms and reads
-lib/{{APP}}_web/routes.ex           @behaviour MishkaCmsCore.ExtensionRouter
-lib/{{APP}}_web/sidebar_menu.ex     "sidebar:menus": the link and every page's gate
-lib/{{APP}}_web/live/admin/dashboard/<page>/index.ex + index.html.heex
-lib/{{APP}}_web/parts/<area>/       page parts, such as a section of the Settings page
-lib/{{APP}}_web/templates/          custom mishka_gervaz templates
-lib/{{APP}}/test/                   the test kit: PluginCase, Factory
-lib/{{APP}}/dev/                    Generator (Ash.Generator) and Seeds
-test/support/                       test router, endpoint, ConnCase, DataCase, test hooks (hooks/),
-                                    one module per file
-```
+The tree, with what each file is for: [../STRUCTURE.md](../STRUCTURE.md), "This project".
 
 A **hook** is a `use MishkaInstaller.Event.Hook` module; a **plugin**, in the admin's words, is what a
 site's owner switches on and off (`GLOSSARY.md`). Every hook is listed in `Application.plugins/0`.

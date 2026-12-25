@@ -17,7 +17,7 @@ All on `https://github.com/mishka-group/<name>`. To read one: a sibling checkout
 | `mishka_blog` | posts, bloggers, comments, ratings, feeds | the reference for an extension |
 | `mishka_document` | versioned docs in many languages, with reviews | the reference for an extension |
 | `mishka_automation` | workflows, AI models and agents, MCP, channels, knowledge | anything with AI: other extensions ask it |
-| `mishka_commerce` | the shop: products, stock, carts, orders | selling; at its first stage |
+| `mishka_commerce` | the shop: products, stock, carts, orders | selling; still being built |
 | `mishka_cms_migration` | brings a WordPress site into the CMS | imports from another system |
 | `mishka_cms_auth_google`, `_github`, `_slack`, `_discord` | one sign-in provider each, as a plugin | the smallest real examples of a plugin |
 | **Libraries, usable without the CMS** | | |
@@ -39,15 +39,16 @@ guarded_struct
   └─ mishka_chelekom
 mishka_gervaz
 
-mishka_cms_core          uses installer, guarded_struct, gervaz, slug
+mishka_cms_core          uses installer, guarded_struct, gervaz, slug; so do most extensions
   ├─ mishka_cms_builder
   ├─ mishka_cms_auth_*
   └─ the extensions      blog, document, automation, migration; commerce also uses pay
-        └─ mishka_cms    the host; ships with blog, document and the sign-ins
+        └─ mishka_cms    the host; ships with the builder, blog, document and the sign-ins
 ```
 
 A dependency points up in this tree, never down: the core knows no extension, and a library knows no CMS. What two extensions
-share goes into the core or a library. One extension reaches another only through events, as an optional dependency.
+share goes into the core or a library. One extension reaches another as an optional dependency only: through its events, or with
+modules that are compiled only when the other one is there. Such optional ones today: automation knows the builder, migration the blog.
 
 ## This project
 
@@ -65,34 +66,45 @@ share goes into the core or a library. One extension reaches another only throug
 ├── mix.exs                      siblings through mishka_dep/2; the `ci` alias
 │
 ├── lib/
-│   ├── {{APP}}.ex               the Ash domain and its code interfaces
+│   ├── {{APP}}.ex               {{MODULE}}: the Ash domain (MishkaGervaz.Domain, AshJsonApi.Domain) and its code interfaces; use MishkaGervaz.Messages
 │   ├── {{APP}}/                 what it does, no web
-│   │   ├── application.ex       supervises the plugins it lists in plugins/0
-│   │   ├── provision.ex         what installing on a site creates: permissions, settings
-│   │   ├── events.ex            the events it fires
+│   │   ├── application.ex       supervises the hooks it lists in plugins/0
+│   │   ├── provision.ex         what a site gets at install: manifest/0 + ensure!/3 through ExtensionProvision
+│   │   ├── repo.ex              AshPostgres.Repo; installed_extensions matches the host's
+│   │   ├── permissions.ex       the permission names, admin:dashboard:{{AREA}}:<area>
+│   │   ├── events.ex            every "{{AREA}}:*" event name, written once
+│   │   ├── plugin_run.ex        the one way a "{{AREA}}:*" event is fired
+│   │   ├── plugin.ex, plugin/   how a plugin kind is built, and the kinds
+│   │   ├── hooks/               the hooks (use MishkaInstaller.Event.Hook): installer, page source, page parts, settings, seed
+│   │   ├── kit.ex               the UI kit it brings; page_source.ex: what its pages read
 │   │   ├── <behaviour>.ex       a contract other extensions implement, such as source.ex
-│   │   ├── <area>/              one folder for each area of the product
-│   │   ├── resources/           Ash resources, their shapes inside
-│   │   │   └── __changes/  __validations/  __calculations/  __preparations/ …
-│   │   ├── plugins/             hooks of mishka_installer
-│   │   ├── workers.ex           what the app attaches for its jobs, such as telemetry
-│   │   ├── workers/__helpers/   code only the jobs use
-│   │   └── _helpers.ex          or __helpers/<topic>.ex
-│   └── {{APP}}_web/             what is seen; may call the part above, never the other way
-│       ├── routes.ex            @behaviour MishkaCmsCore.ExtensionRouter: routes(:admin | :public | :api)
-│       ├── sidebar_menu.ex      the "sidebar:menus" plugin: the menu entry, each page's permission written once
-│       ├── live/admin/dashboard/<page>/   index.ex and index.html.heex, one thin LiveView a page
-│       ├── controllers/         downloads, feeds, webhooks
-│       ├── templates/           function components the pages share
-│       └── ash_json_api_router.ex   only when it serves JSON:API
+│   │   ├── <area>/              one folder for each area, its resources inside (below); __page/: one page's own forms and reads
+│   │   ├── dashboard/           cards of the CMS overview
+│   │   ├── workers/             only when an AshOban trigger is not enough; workers/__helpers/: code only the jobs use
+│   │   ├── _helpers.ex          or __helpers/<topic>.ex
+│   │   ├── test/                the test kit plugin authors use: PluginCase, Factory
+│   │   └── dev/                 Generator (Ash.Generator) and Seeds
+│   ├── {{APP}}_web/             what is seen; may call the part above, never the other way
+│   │   ├── routes.ex            @behaviour MishkaCmsCore.ExtensionRouter: routes(:admin | :admin_standalone | :public | :api)
+│   │   ├── sidebar_menu.ex      the "sidebar:menus" plugin: the menu entry, each page's permission written once
+│   │   ├── live/admin/dashboard/<page>/   index.ex and index.html.heex, one thin LiveView a page
+│   │   ├── parts/<area>/        page parts, such as a section of the Settings page
+│   │   ├── ui_adapter.ex        the look of gervaz here; field_types/: our own fields
+│   │   ├── templates/           custom mishka_gervaz templates and components the pages share
+│   │   ├── controllers/         downloads, feeds, webhooks
+│   │   └── ash_json_api_router.ex   only when it serves JSON:API
+│   └── mix/tasks/               Igniter tasks it ships
 ├── priv/
-│   └── cms_ui_kits/{{APP}}.json the components of the visitor's pages; the pages themselves are made in the CMS
+│   ├── kit_src/<block>/         the source of each block: template.heex and component.json
+│   └── cms_ui_kits/{{APP}}.json the built kit; never edited by hand
 ├── config/                      only to run and test this repo alone
 ├── test/
 │   ├── {{APP}}/  {{APP}}_web/   the same paths as lib/
-│   ├── support/  fixtures/      cases, factory, fakes; answers recorded from the real service
+│   ├── support/                 test router, endpoint, ConnCase, DataCase, test hooks (hooks/), one module per file
+│   ├── fixtures/                answers recorded from the real service
 │   └── credo/                   our own Credo checks
 │
+├── develop/{{APP}}_design/      the HTML design the pages are built from
 ├── docs/
 │   ├── INDEX.md                 every page, start here
 │   ├── STRUCTURE.md             this page
@@ -110,6 +122,37 @@ share goes into the core or a library. One extension reaches another only throug
 └── LICENSES/  REUSE.toml        the licence of each file
 ```
 
+### Resources: two layouts, both agreed
+
+| | Everything in one place | One folder per area |
+|---|---|---|
+| Who | `mishka_blog`, `mishka_document` | `mishka_commerce` |
+| Resources | `resources/<resource>.ex`, with `resources/__changes/` and the like | `<area>/<resource>.ex`, with `<area>/__changes/` and the like |
+| Hooks | `plugins/`, since these repos have no plugin kinds of their own | `hooks/` for all, `<area>/hooks/` for one area |
+| Domain, routes, menu | one file each | each area has `area.ex`, and the shared files only fold them |
+| Choose it when | a few resources, one builder | many areas, several builders at once; the reason is in the decision "one folder per area" |
+
+`mishka_automation` stands between them: a large `resources/`, and a folder for each area's other code. Keep to the layout the repo has.
+
+## Pages a visitor sees: the runtime
+
+They are rows of the site and not files, so its owner can edit them. The core keeps them in `runtime/`:
+
+| Folder of core's `runtime/` | Holds |
+|---|---|
+| `resources/` | the rows: pages, layouts, components, translations, UI kits, media, sites, settings |
+| `compilers/`, `handlers/` | make modules of those rows, install and upgrade kits |
+| `states/` | the caches each visit reads |
+
+The host shows them with one LiveView, `MishkaCmsWeb.RuntimeLive`. What an extension gives:
+
+1. **Blocks**: the UI kit in `priv`.
+2. **Starting pages**: a list in `provision.ex`. An admin's "set up" writes only what the site is missing and updates nothing.
+3. **What a page reads**: a hook on `runtime:page:source`.
+4. **Words**: English, registered as the site's translations.
+
+The rules for them: [agents/visitor-pages.md](agents/visitor-pages.md).
+
 ## Where does it go?
 
 | You have | It goes to |
@@ -118,8 +161,8 @@ share goes into the core or a library. One extension reaches another only throug
 | code one part uses | that part's `__` folder |
 | code two parts use | the closest folder that holds both; the table of helpers has the details |
 | an admin page | `live/admin/dashboard/<page>/`, its route and its menu entry |
-| something a visitor sees | a component of the UI kit under `priv` (tree above), never a route or a module |
-| a point where others may join in | an event, and its line in `usage-rules/events.md` |
+| something a visitor sees | a component of the UI kit under `priv` (tree above), never a LiveView or a page route; a route only for an action: a form `POST`, a return from a payment |
+| a point where others may join in | an event: its name in `events.ex`, its line in `usage-rules/events.md` |
 | a rule for agents | the page of its topic; one line in `AGENTS.md` only when every task needs it |
 | a reason somebody will ask for | a decision in `adr/` |
 
