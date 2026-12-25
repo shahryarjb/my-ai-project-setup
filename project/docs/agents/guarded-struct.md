@@ -34,7 +34,7 @@ Take the first line that fits.
 | A rule over fields always sent together | `main_validator` of the shape |
 | A rule that reads the database, or a value the change did not send | an Ash validation |
 
-A test fails for a map of a resource with no shape, and names the few left, each with its reason. Several modules stay several
+<!-- FIT: only where that test is --> A test fails for a map of a resource with no shape, and names the few left, each with its reason. Several modules stay several
 on purpose where a callback takes each alone.
 
 ## Where the truth is

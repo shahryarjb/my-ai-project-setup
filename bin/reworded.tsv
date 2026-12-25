@@ -182,3 +182,4 @@ before writing elixir, phoenix, liveview, ash or any extension code, r	project/d
 a function written the same way in two modules moves to helpers.ex of 	project/docs/principles/simplicity.md	it now says what holds in every repo
 the commit hook checks it.	project/docs/principles/style.md	it now says what holds in every repo
 names are :mishka cms, :{{area}}	project/docs/principles/telemetry.md	it now says what holds in every repo
+how it is done in a cms extension is in docs/agents/	project/docs/principles/README.md	it now says what holds in every repo
