@@ -64,6 +64,8 @@ that differ: a better general line comes here first.
 ## Good to know
 
 - `FRICTION.md` and `TODO.md` come with an empty table. Each project's agents fill their own; rows are never copied between projects.
+- A shared rule, skill or check that changes in any project comes here as a PR, so all projects stay the same: `project/docs/contracts.md`,
+  "A shared file changed".
 - To change a rule: edit `project/` or `optional/`, note it in `SOURCES.md` when it came from another repo, then bring it to each
   project. `bin/nothing-lost` says what the change lost; a sentence only reworded gets its line in `bin/reworded.tsv`.
 - Licence: a project is Apache-2.0. One that is sold takes Mishka's [commercial licence](optional/commercial-license/README.md).

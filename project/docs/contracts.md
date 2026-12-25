@@ -20,8 +20,29 @@ Go through the list before you land. Each line is done, or named in the handoff 
 - [ ] **`TODO.md`** has each gap, and lost the lines you closed.
 - [ ] **`CHANGELOG.md`** has the change a user sees.
 - [ ] **`docs/INDEX.md`** has each new page and the handoff, under its area.
+- [ ] **Shared files for agents** are in the setup repo too, as a PR: "A shared file changed", below.
 - [ ] **The handoff**, below.
 - [ ] **The gate** is green on the last commit.
+
+## A shared file changed
+
+[my-ai-project-setup](https://github.com/shahryarjb/my-ai-project-setup) is the source of truth for the files for agents in all our projects. What
+changes only here makes the projects drift apart.
+
+- **Shared**: what would be just as true in another of our projects. A skill, a hook, a Credo check, a page of `docs/principles/`,
+  the general part of a guide or of `AGENTS.md`.
+- **Only ours, so it stays here**: the rows of `FRICTION.md` and `TODO.md`, the glossary, ADRs, handoffs, and each line about
+  {{NAME}} itself.
+
+1. In a clone of the setup repo: a branch from the newest `master`, and the change under `project/`, or `optional/` when not every
+   project needs it. The names of this project become the placeholders its README lists.
+2. **That repo is public**: no private name, path, code or key goes there.
+3. A new file gets its line in `bin/files.tsv`, and its source in `SOURCES.md`. `bin/nothing-lost` shows no sentence without a place, and
+   `reuse lint` passes.
+4. Open the PR and link it in the PR here. The owner merges it. The other projects take it from there with `bin/check`, each in
+   its own PR.
+
+A shared file that is better in the setup repo than here is brought here the same way, never fixed a second time by hand.
 
 ## Task report (the message that ends a task)
 

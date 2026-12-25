@@ -177,6 +177,8 @@ The exact shapes are in `docs/contracts.md`; read it before the first commit.
 - One open PR per repo; a new task is a commit in it: `type(scope): what the code now does`, staged by path. Never amend,
   force-push or rebase what is pushed: others build on it.
 - Only the owner merges, releases or deploys.
+- **A shared file for agents that changes or is added here goes to [my-ai-project-setup](https://github.com/shahryarjb/my-ai-project-setup) too, as a PR**: a skill,
+  a hook, a check, a principle, a guide or a rule that holds in every project. The steps: `docs/contracts.md`, "A shared file changed".
 - The commit that leaves a gap adds its `TODO.md` line; the one that fixes it removes the line.
 
 ## Task end

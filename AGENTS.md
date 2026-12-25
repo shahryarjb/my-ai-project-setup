@@ -8,4 +8,4 @@ This repo holds the files other projects take for their agents. It is public.
 - `project/` holds what every project gets; what only some need goes to `optional/` with a line saying when.
 - After a change: `bin/nothing-lost`, `bash -n bin/setup bin/check bin/lib.sh`, `bin/setup` into an empty folder, no placeholder left, `reuse lint`.
 - A new or removed file of `project/` gets its line in `bin/files.tsv`.
-- Never push without the owner.
+- Never push to `master` without the owner. A change that comes from work in another project is a branch and a PR; the owner merges it.
