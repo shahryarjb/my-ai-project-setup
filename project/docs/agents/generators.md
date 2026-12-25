@@ -8,6 +8,28 @@ add a dependency, a resource, a mix task, a macro or a DSL.
   (<https://github.com/mishka-group/mishka_chelekom>, its mix tasks).
 - A dependency line in `mix.exs` of a Mishka package uses `mishka_dep/2`, so a sibling checkout is picked up.
 
+## The rules
+
+Hard rules 12, 15 and 16 in full.
+
+- **Generate with Igniter, never by hand or with plain mix**: every project, dependency, resource,
+  domain, migration and install step comes from an Igniter task, never `mix new`, `mix phx.new` alone or a hand
+  edit of `mix.exs`. **Every mix command we ship is an `Igniter.Mix.Task`** (owner, 2026-12-21), never a bare
+  `Mix.Task`; only a check that writes no file, such as a Credo or CI task, may be one, and it says why. Edit
+  what the task wrote; never write a migration or a snapshot yourself. The task for each, and what to read
+  before writing Igniter code: `docs/agents/generators.md`. The task also does the wiring a hand edit forgets.
+- **Spark DSLs are kept current before every commit.** A change to a DSL of ours is committed with its formatter
+  entry, cheat sheet and doc links (the commands are in `docs/agents/generators.md`), and `mix ci` checks them. The
+  commit that adds the first DSL adds those steps to `mix ci`.
+- **Every macro is a Spark DSL, an Ash extension when it can be** (owner, 2026-12-21: in every place that
+  needs one): a DSL, a `use` that writes code
+  or any `defmacro` that declares something is built with Spark (`Spark.Dsl`,
+  `Spark.Dsl.Extension`: sections, entities, transformers, verifiers, an `Info` module), never
+  hand-written macros. When it configures a resource or a domain, make it an Ash extension
+  (`extensions: [...]`), as `GuardedStruct.AshResource` and `MishkaGervaz.Resource` are. Plain
+  `defmacro` stays only where Spark has no place (an `ExUnit.CaseTemplate`, a one-line guard).
+  Then rule 15 applies.
+
 ## Which task
 
 - a project: `mix igniter.new <name>` (Phoenix: `mix igniter.new <name> --with phx.new`);
@@ -15,11 +37,9 @@ add a dependency, a resource, a mix task, a macro or a DSL.
   `MIX_ENV=dev mix usage_rules.sync --yes`, which adds its usage rules to `dependency-rules.md`;
 - Ash: `mix ash.gen.domain` and `mix ash.gen.resource` (Igniter tasks), then
   `mix ash.codegen <name>` for migrations and snapshots;
-- a new mix task of our own: `mix igniter.gen.task`. **Every mix command we ship is an
-  `Igniter.Mix.Task`** (owner, 2026-12-21), never a bare `Mix.Task`; only a check that writes no file,
-  such as a Credo or CI task, may be one, and it says why.
+- a new mix task of our own: `mix igniter.gen.task`.
 
-Edit what the task wrote; never write a migration or a snapshot yourself. Run with `--dry-run` first when the change
+Run with `--dry-run` first when the change
 is large.
 
 ## Before writing Igniter code

@@ -18,6 +18,20 @@ How {{NAME}} asks and tells plugins, and how a new event, place or kind is added
 - A web request: `Hook.call("web:request:{{AREA}}_...", conn)`; a plugin may halt it.
 - An event is named `{{AREA}}:<thing>:<what>`.
 
+## What is a plugin, and how an event is named
+
+Hard rules 5 and 26 in full.
+
+- **Plugin-based everywhere**: <!-- FIT: the things of this project a plugin brings --> a list
+  action, an export or import format, a report or a card on a page is a plugin on a Mishka Installer event, and every
+  place another package may want to extend fires an event. {{NAME}} stays small: <!-- FIT: what never goes into it -->
+- **Event names follow one rule** and are written once: `{{AREA}}:<page>:<place>` is a place on a page a plugin
+  fills, `{{AREA}}:<record>:before_<verb>` runs before {{NAME}} does something and its answer is read, and a
+  past tense (`{{AREA}}:record:published`) tells what happened, nothing is read back. A `before_` point that
+  cannot run, raises or runs out of time refuses the action: a failing plugin is never the same as no plugin. A plugin
+  that is off leaves no part on any page. Every event a plugin can hear is named in `usage-rules/events.md` in the
+  commit that fires it.
+
 ## Ask and tell
 
 - **Ask before the transaction opens**, in `before_transaction`: the plugins run on a connection of their own and see

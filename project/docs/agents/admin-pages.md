@@ -61,6 +61,12 @@ Read first, in the `__extensions/` folder of the CMS checkout:
 - **Bulk and row actions:** gervaz `bulk_actions` call the resource's update actions (bulk-ready
   code interfaces); a confirm comes first where it cannot be undone. A final action has no Undo (AGENTS.md, rule 28).
 
+### A final action
+
+Hard rule 28 in full. **A final action has no Undo**: an email sent, an erase, a key revoked. <!-- FIT: the other final actions of this project --> Its confirm
+says "This cannot be taken back.", and its toast offers no Undo. A change that can be taken back has an Undo, and
+that Undo takes back only its own change.
+
 ## Places a plugin fills
 
 A place on a page is named `{{AREA}}:<page>:<place>`, and all names are written once, as functions of `{{MODULE}}.Events`: code

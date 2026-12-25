@@ -42,18 +42,28 @@ that differ: a better general line comes here first.
 
 | Folder | What | Use |
 |---|---|---|
-| `project/` | everything a project gets, at the same paths: `AGENTS.md`, 40 skills, guides, hooks, CI, Credo checks | copied by `bin/setup` |
-| `optional/` | the commercial licence, Jido, money and payments, a design folder, commits on `master` | copied by hand when it fits |
+| `project/` | everything a project gets, at the same paths: `AGENTS.md`, 31 skills, principles, guides, hooks, CI, Credo checks | copied by `bin/setup` |
+| `optional/` | the commercial licence, nine skills for work that is not code, Jido, money and payments, a design folder, commits on `master` | copied by hand when it fits |
 | `decisions/` | 11 decisions that hold for any extension | read, or copied as an ADR |
-| `reference/` | the AI files of Automation, Commerce and the CMS as they were | only read |
 | `bin/files.tsv` | each file: copy as it is, fit to the project, or optional | read by `bin/check` |
-| `SOURCES.md` | where each file came from, and what was left out | only read |
+| `bin/nothing-lost` | names every sentence a change would lose | run before a commit here |
+| `SOURCES.md` | where each file came from, what was left out, and links to see a rule in a real project | only read |
 
 `{{APP}}`, `{{MODULE}}`, `{{NAME}}` and `{{AREA}}` (the app without `mishka_`) are the names `bin/setup` fills in.
+
+## Where a rule stands
+
+| Place in a project | Holds |
+|---|---|
+| `AGENTS.md` | what every task needs, one or two sentences a rule |
+| `docs/principles/` | how we write Elixir in any project, and the ideas from books |
+| `docs/agents/` | how it is done in a CMS extension |
+| `.claude/skills/` | the steps of a job |
 
 ## Good to know
 
 - `FRICTION.md` and `TODO.md` come with an empty table. Each project's agents fill their own; rows are never copied between projects.
-- To change a rule: edit `project/` or `optional/`, note it in `SOURCES.md` when it came from another repo, then bring it to each project.
+- To change a rule: edit `project/` or `optional/`, note it in `SOURCES.md` when it came from another repo, then bring it to each
+  project. `bin/nothing-lost` says what the change lost; a sentence only reworded gets its line in `bin/reworded.tsv`.
 - Licence: a project is Apache-2.0. One that is sold takes Mishka's [commercial licence](optional/commercial-license/README.md).
 - This repo is public: nothing from a private project goes in.

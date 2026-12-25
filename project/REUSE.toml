@@ -32,8 +32,6 @@ SPDX-License-Identifier = "Apache-2.0"
 # The agent skills by Matt Pocock (github.com/mattpocock/skills), kept as he wrote them.
 [[annotations]]
 path = [
-  ".claude/skills/ask-matt/**",
-  ".claude/skills/chief-of-staff/**",
   ".claude/skills/claude-handoff/**",
   ".claude/skills/code-review/**",
   ".claude/skills/codebase-design/**",
@@ -47,25 +45,18 @@ path = [
   ".claude/skills/implement-spec/**",
   ".claude/skills/implement/**",
   ".claude/skills/improve-codebase-architecture/**",
-  ".claude/skills/loop-me/**",
   ".claude/skills/pr/**",
   ".claude/skills/prototype/**",
   ".claude/skills/research/**",
   ".claude/skills/retro/**",
   ".claude/skills/setup-matt-pocock-skills/**",
   ".claude/skills/tdd/**",
-  ".claude/skills/teach/**",
-  ".claude/skills/to-questionnaire/**",
   ".claude/skills/to-spec/**",
   ".claude/skills/to-tickets/**",
   ".claude/skills/triage/**",
   ".claude/skills/wait-what/**",
   ".claude/skills/wayfinder/**",
-  ".claude/skills/wizard/**",
-  ".claude/skills/writing-beats/**",
   ".claude/skills/writing-for-agents/**",
-  ".claude/skills/writing-fragments/**",
-  ".claude/skills/writing-shape/**",
 ]
 SPDX-FileCopyrightText = "2026 Matt Pocock"
 SPDX-License-Identifier = "MIT"

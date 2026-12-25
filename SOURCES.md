@@ -5,11 +5,21 @@ A = [mishka_automation](https://github.com/mishka-group/mishka_automation) at `0
 H = [mishka_cms](https://github.com/mishka-group/mishka_cms) at `8474bfa`. "Generic wording" means general text already
 written without any product's words, taken from the Mishka extensions as of 2026-12-25; most of it is C's word for word.
 
+## See a rule in a real project
+
+The files as they were when this repo was filled. A commit does not change, so these links stay true.
+
+| Repo | Rules | Guides | Decisions |
+|---|---|---|---|
+| Automation | [AGENTS.md](https://github.com/mishka-group/mishka_automation/blob/0bf3ec6735df56100cd310c669b3b0492b0fd746/AGENTS.md) | [docs/](https://github.com/mishka-group/mishka_automation/tree/0bf3ec6735df56100cd310c669b3b0492b0fd746/docs) | [docs/adr/](https://github.com/mishka-group/mishka_automation/tree/0bf3ec6735df56100cd310c669b3b0492b0fd746/docs/adr) |
+| Commerce | [AGENTS.md](https://github.com/mishka-group/mishka_commerce/blob/a0558e518ec0379c90dd9dec79160e8294445910/AGENTS.md) | [docs/](https://github.com/mishka-group/mishka_commerce/tree/a0558e518ec0379c90dd9dec79160e8294445910/docs) | [docs/adr/](https://github.com/mishka-group/mishka_commerce/tree/a0558e518ec0379c90dd9dec79160e8294445910/docs/adr) |
+| CMS | [AGENTS.md](https://github.com/mishka-group/mishka_cms/blob/8474bfadeda75ecf887007f1118ff3b8e1f50856/AGENTS.md) | [docs/](https://github.com/mishka-group/mishka_cms/tree/8474bfadeda75ecf887007f1118ff3b8e1f50856/docs) | - |
+
 ## Taken
 
 | Here | From | Commit |
 |---|---|---|
-| `project/.claude/skills/` (all but those below) | C | `a0558e51` |
+| `project/.claude/skills/` (all but those below), and the nine of Matt Pocock's in `optional/` | C | `a0558e51` |
 | `project/.claude/skills/mishka-code-design/` | C, with two general sentences restored from A | `a0558e51`, `0bf3ec67` |
 | `project/.claude/skills/mishka-localize-image/` | C, with one sentence made product-free | `a0558e51` |
 | `project/.claude/skills/domain-modeling/`, `verify/` | generic wording; `ADR-FORMAT.md` points to the ADR template | - |
@@ -30,7 +40,7 @@ written without any product's words, taken from the Mishka extensions as of 2026
 | `docs/agents/writing-a-plugin.md` | C's `docs/plugins/README.md` and `usage-rules.md`; A's `docs/plugin-in-one-page.md` | `a0558e51`, `0bf3ec67` |
 | `docs/handoffs/README.md`, `GLOSSARY.md`, `usage-rules*`, `dependency-rules.md` | skeletons written from C and A | - |
 | `FRICTION.md`, `TODO.md` | the rules of the two files, with an empty table | - |
-| `reference/` | the AI files of A, C and H as they were; `reference/README.md` has the commits | - |
+| `project/docs/principles/` | the general parts of the `mishka-code-design` skill and of `AGENTS.md`, moved word for word; `data.md`, `performance.md` and the first five lines of `errors.md` are new, from Elixir's own anti-pattern pages and our rules (2026-12-25) | - |
 | `optional/commercial-license/`, `LICENSES/LicenseRef-Mishka-Commercial.txt` | the owner's own licence text, taken in at their word (2026-12-25) | - |
 | `optional/.claude/skills/jido/`, `docs/agents/jido.md`, `rules/mcp-and-jido.md` | A (rules 9, 20, 21, 27, 28) | `0bf3ec67` |
 | `optional/docs/agents/test-kit.md`, `money.md`, `test/credo/render_async.ex`, `rules/`, `masters.yml`, `beside-masters` | C; one kit paragraph from A | `a0558e51`, `0bf3ec67` |
@@ -60,13 +70,13 @@ written without any product's words, taken from the Mishka extensions as of 2026
 | `runner/`, `scripts/` | A | its coding-agent runner and hub check |
 | `docs/adr/` | A, C | product decisions, except the ones rewritten in `decisions/` (A's are all about its own engine and hub) |
 | `docs/handoffs/`, `docs/plan/`, `docs/plugins/` (but its `README.md`), `docs/guides/`, `docs/artifacts/*/` | A, C | history, plans and product guides |
-| `docs/*.md` of A (ai, bots, channels, coding, knowledge, mcp-hub, receipts, security reviews, the guides of its plugin kinds) | A | pages about Automation itself; two are lifted, above. All can be read in `reference/automation/docs/` |
-| `docs/agents/` pages of areas (catalogue, carts, pay, engine, workflows and the like) | A, C | one product's areas; what holds for every extension is in the guides above. All can be read in `reference/` |
+| `docs/*.md` of A (ai, bots, channels, coding, knowledge, mcp-hub, receipts, security reviews, the guides of its plugin kinds) | A | pages about Automation itself; two are lifted, above. All can be read through the links above |
+| `docs/agents/` pages of areas (catalogue, carts, pay, engine, workflows and the like) | A, C | one product's areas; what holds for every extension is in the guides above. All can be read through the links above |
 | `usage-rules.md`, `usage-rules/*` text | A, C | a product's own rules; skeletons are here |
 | `README.md`, `CHANGELOG.md`, `LICENSE` | A, C | a product's own; a project writes them |
 | `mix.exs`, `mix.lock` | A, C | only the shared parts, in `mix.exs.parts` |
 | `.sobelow-skips` | a private extension, H | findings of one router |
 | `REVIEW.md`, `GLOSSARY.md`, `SECURITY.md` text of one product | A, C | generic forms are here |
-| the rows of `FRICTION.md` and `TODO.md` | A, C, H | each repo's own, never global: a row is true of one repo on one day. They are not in `reference/` either |
+| the rows of `FRICTION.md` and `TODO.md` | A, C, H | each repo's own, never global: a row is true of one repo on one day. |
 | `.github/workflows/` release, deps-bump, hex-audit, `mishka-*`, `scripts/`, `CI.md`, dependents list | H | the shared CI itself lives in H |
 | `Dockerfile`, `.dockerignore`, `rel/`, `examples/`, `.igniter.exs` | H | the host's deploy and setup |

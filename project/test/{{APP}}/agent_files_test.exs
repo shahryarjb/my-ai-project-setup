@@ -82,6 +82,15 @@ defmodule {{MODULE}}.AgentFilesTest do
     end
   end
 
+  test "AGENTS.md and the pages of principles stay short enough to be read, and each page says when it is opened" do
+    pages = Path.wildcard("docs/principles/*.md") -- ["docs/principles/README.md"]
+
+    assert words("AGENTS.md") <= 2_600
+    assert Enum.reject(pages, &(words(&1) <= 600)) == []
+    assert Enum.map(pages, &Path.basename/1) -- links("docs/principles/README.md") == []
+    assert File.read!("AGENTS.md") =~ "docs/principles/README.md"
+  end
+
   test "each decision has a number of its own and is in the list" do
     adrs = Enum.map(adr_files(), &Path.basename/1)
 
@@ -203,6 +212,8 @@ defmodule {{MODULE}}.AgentFilesTest do
         String.starts_with?(path, @roots),
         do: String.replace(path, ~r/:\d.*$/, "")
   end
+
+  defp words(page), do: page |> File.read!() |> String.split() |> length()
 
   defp twice(list), do: Enum.uniq(list -- Enum.uniq(list))
 end

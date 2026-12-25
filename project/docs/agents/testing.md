@@ -10,7 +10,15 @@
 - CI runs its partitions each on its own database (`MIX_TEST_PARTITION`).
 - `config/test.exs` sends email to the test mailbox and every outside service to `Req.Test`.
 
+- Every control has a `data-testid`.
+- When a page hangs, a job stalls or a test waits on a message that never comes, watch the running node
+  before guessing: [insider.md](insider.md).
+
 ## A structure that helps build the feature
+
+A feature comes with the test structure that helps build it (a kit in `lib/`, contract cases per plugin
+kind, stand-ins for outside services, and `Igniter.Test` for every mix task), not only tests of its
+output.
 
 Tests here are not a check of one output after the fact. Each feature comes with the test structure
 that makes it easy to build, change and prove: a test kit, contract cases, stand-ins and fixtures,

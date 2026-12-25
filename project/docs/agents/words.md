@@ -1,7 +1,6 @@
 # Words a person reads
 
-The backend is the core's, `MishkaCmsCore.Gettext`; this repo has no backend and no gettext catalogue of its own. The extension
-brings English alone and the site translates it.
+The extension brings English alone and the site translates it. The rule itself is at the end of this page.
 
 - A module that shows text: `use Gettext, backend: MishkaCmsCore.Gettext`, then `gettext/1,2`
   and `dgettext/2` (a domain only when the core has it).
@@ -33,5 +32,17 @@ brings English alone and the site translates it.
   gettext in its own catalogue, where `mix mishka_cms_core.gettext.collect`, run in the site, gathers the messages of every package it
   installed. The decision "an extension brings English alone" has the reason.
 - A test that needs a translated word writes it itself. A gettext message with no translation begins with `[es] ` in a test.
+
+## The rule
+
+Hard rule 18 in full. **Every word a person reads goes through gettext, the CMS's way**: the backend is the core's,
+`MishkaCmsCore.Gettext`; this repo has no backend and no gettext catalogue of its own. No literal string in a
+template, a flash or a notice, and never `inspect/1` or an exception's text for a refusal: it is a translated
+sentence. Messages are MessageFormat 2; text that is stored or leaves a page is
+`MishkaCmsCore.Localized.plain/3`; a permission name is written whole. **An extension brings
+English alone**: no text in another language in `lib` or `priv`.
+The site translates it: a visitor's words on the CMS page Translations, the rest in its own catalogue, gathered by
+`mix mishka_cms_core.gettext.collect`. <!-- FIT: keep this sentence only when the repo is private: --> This repo is private, so never pass its path to `mix mishka_cms_core.gettext.extensions`: it writes our messages into the core's public
+`.pot` files. Placeholders, plurals, stored text, permission names and other processes. The way for each kind of text: `docs/agents/words.md`.
 
 <!-- FIT: the words of this project that need care -->

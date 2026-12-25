@@ -4,12 +4,21 @@
 
 The repo tests alone: `MIX_ENV=test mix ash.codegen setup` once (the schema is generated and gitignored), then
 `mix test`. PostgreSQL on `localhost`, database `{{APP}}_test<MIX_TEST_PARTITION>`. Give each worktree its
-own `MIX_TEST_PARTITION`. An old generated schema that no longer matches: use a fresh worktree, never edit a migration.
+own `MIX_TEST_PARTITION`, since two suites on one database break each other. An old generated schema that no longer matches: use a fresh worktree, never edit a migration.
+
+Never export `MIX_ENV` for `mix test` (`config/test.exs` says why).
 
 ## Sibling packages
 
 `mix.exs` takes `../mishka_cms_core`, `../mishka_gervaz` or `../mishka_installer` when that is a git checkout, else the
-Hex release. A worktree in another folder sees other siblings, or none: CI uses Hex.
+Hex release. A worktree in another folder sees other siblings, or none: CI uses Hex. Know which one you compiled against.
+
+## Which repo a fix goes to
+
+Put each fix in the repo that owns the behaviour (the table of `AGENTS.md`). Nothing is pushed to `master` directly:
+`.claude/hooks/block-dangerous-git.sh` refuses `git push` from an agent's shell: leave the branch
+committed and say so, and the owner (or a session the owner allows) pushes it and opens the PR.
+When a fix needs another package's new release, that package is released first.
 
 ## Skills
 
@@ -78,6 +87,14 @@ is local) and its trigger ends it within a minute, or run its system action as i
 **The two checks on GitHub.** `CI` runs against the Hex releases of the Mishka packages: it proves what a person installs. A
 project that must be tried beside their unreleased masters has a second workflow, and red only in `CI` then means a package waits for
 its release.
+
+## What is there already
+
+Hard rule 3 in full. **Reuse before you write, mishka_cms_core first**: it is in every Mishka project and already has most helpers an
+extension needs (permissions, tenant and site checks, the admin site pick, settings, activity, notices, install, test
+factories, gettext, the admin UI adapter and components). Search it (`../mishka_cms_core` or `deps/mishka_cms_core`) before
+writing any helper; when it lacks a generic one, add it there, not here. Then Ash, AshOban, mishka_installer events, mishka_gervaz, guarded_struct, and
+`Phoenix.LiveView.JS` before a JS hook.
 
 ## Learn from the existing code
 

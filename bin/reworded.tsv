@@ -1,0 +1,40 @@
+see references/telemetry.md .	project/docs/principles/telemetry.md	the same rule in other words
+the guide of what you change , in docs/agents/ :	project/AGENTS.md	the same rule in other words
+the guides of this project's areas -- .	project/AGENTS.md	the same rule in other words
+docs/index.md lists every page, with the decisions ( docs/adr/readme.m	project/docs/contracts.md	the same rule in other words
+read these when the task gets there:	project/AGENTS.md	the same rule in other words
+write a todo, a limit or a missing piece;	project/AGENTS.md	the same rule in other words
+which shipped code to copy docs/agents/working.md , "learn from the ex	project/docs/agents/working.md	the same rule in other words
+mishka cms is the platform this runs on:	project/AGENTS.md	the same rule in other words
+read the host's agents.md , friction.md and docs/ ( mishka-group/mishk	project/AGENTS.md	the same rule in other words
+nothing is pushed to master directly.	project/AGENTS.md	the same rule in other words
+put each fix in the repo that owns the behaviour:	project/AGENTS.md	the same rule in other words
+what each step catches is in docs/guardrails.md , and no rule a tool h	project/docs/guardrails.md	the same rule in other words
+it passes before a branch is handed over.	project/AGENTS.md	the same rule in other words
+tests need the generated schema once:	project/AGENTS.md	the same rule in other words
+mix env=test mix ash.codegen setup , then mix test .	project/AGENTS.md	the same rule in other words
+mix.exs uses a sibling checkout ../<name of a mishka package when ther	project/docs/agents/working.md	the same rule in other words
+each agent works in its own clone or worktree, with its own mix test p	project/docs/agents/working.md	the same rule in other words
+every link given to the owner uses http://localhost:<port , never 127.	project/AGENTS.md	the same rule in other words
+a worktree is removed only after its commits are proven to be elsewher	project/docs/agents/working.md	the same rule in other words
+the code style is the mishka-code-design skill, always :	project/AGENTS.md	the same rule in other words
+no comment stands inside a function, a list or above a defp :	project/AGENTS.md	the same rule in other words
+the skill, references/telemetry.md .	project/docs/principles/telemetry.md	the same rule in other words
+the skill, references/structure.md .	project/docs/principles/simplicity.md	the same rule in other words
+wait on messages and telemetry.	project/docs/principles/telemetry.md	the same rule in other words
+a fresh clone has no migrations:	project/AGENTS.md	the same rule in other words
+mix env=test mix ash.codegen setup first.	project/AGENTS.md	the same rule in other words
+each clone runs with its own mix test partition , since two suites on 	project/docs/agents/working.md	the same rule in other words
+a stage that talks to an outside service is called done only after its	project/AGENTS.md	the same rule in other words
+read the open ones before starting, and name them in commits and prs (	project/AGENTS.md	the same rule in other words
+a new task is a commit in it.	project/AGENTS.md	the same rule in other words
+a gap is a limit, a missing piece or a todo written anywhere.	project/docs/agents/working.md	the same rule in other words
+the commit that writes one adds its todo.md line with the issue's link	project/docs/agents/working.md	the same rule in other words
+the commit that fixes it removes the line and updates every place that	project/docs/agents/working.md	the same rule in other words
+commits, the check results, the guesses (rows in friction.md ), what i	project/docs/contracts.md	the same rule in other words
+the list of docs/contracts.md , "landing", is done, ci green on the la	project/docs/contracts.md	the same rule in other words
+give each worktree its own mix test partition .	project/docs/agents/working.md	the same rule in other words
+branches are pushed, master changes only through a pr, and nobody forc	project/docs/contracts.md	the same rule in other words
+a push the git hook refuses is handed to the owner.	project/docs/contracts.md	the same rule in other words
+not to be undone permissions in .claude/settings.json a forced push	project/docs/guardrails.md	a rule on `.env` was added to the sentence
+a script, an alias or git -c	project/docs/guardrails.md	a rule on `.env` was added to the sentence

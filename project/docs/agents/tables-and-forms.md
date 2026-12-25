@@ -5,6 +5,17 @@ Every table and form is gervaz's (AGENTS.md, rule 6); what is ours is how it is 
 
 <!-- FIT: which resources declare a table or a form, with which adapter and templates, and where a page of every piece with sample rows is -->
 
+## The rule
+
+Hard rule 6 in full. **mishka_gervaz for every table and every form, no exception** (owner, 2026-12-21): declared in the resource's DSL, never
+a hand-written `<table>`, `<form>`, `<.form>` or input. When its look or shape cannot draw what the design shows, the
+answer is a custom adapter, template or field type **inside this repo**, still run by gervaz
+(`docs/agents/tables-and-forms.md`), never a page of its own markup. A visitor's form is a kit component. First read how the other Mishka extensions declare the same
+kind (`docs/agents/working.md`, "Learn from the existing code") and follow that shape. What gervaz cannot do and several
+extensions need goes into gervaz, on its one branch.
+When a list needs a shape the stock template cannot draw, write a custom template
+(`use MishkaGervaz.Table.Behaviours.Template`), as `MishkaBlogWeb.Templates.PostCard` does, not a hand-written page.
+
 ## Pick a piece
 
 What gervaz's stock template and field types cannot draw is a template or a field type of our own. mishka_commerce has one

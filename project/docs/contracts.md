@@ -32,11 +32,31 @@ Go through the list before you land. Each line is done, or named in the handoff 
 - Your to-do: only what blocks, or a fact only the owner has.
 - A stage table (✅ 🔄 ⏳ ❓ ⏸️) only in the message that ends a task.
 
+## Before you start
+
+- The plan is the issues of this repo: read the open ones before starting. Research goes on the issue as a comment. Every issue and PR carries its labels,
+  its version's milestone and what blocks it.
+- An issue in a public repo names nothing private.
+
 ## Commit
 
 `type(scope): what the code now does`, related files only, staged by path. No step numbers, tool
 names or "findings". Never amend, force-push or rebase what is pushed. Branches are pushed, `master` changes only through a PR, and
-nobody force-pushes; a push the git hook refuses is handed to the owner.
+nobody force-pushes. The git hook refuses
+every push an agent makes: hand a refused command to the owner, never try another spelling.
+
+## Nothing private, and the licence
+
+- **Private stays private**: <!-- FIT: public, private today and open source later, or private --> write every file,
+  issue and commit as if it were public. A sibling extension in `__extensions/` that is not public on GitHub (check
+  with `gh repo view`) is private: take its patterns, never its names, code, text, data or details, into this repo, its
+  issues or commits. Mishka Automation is the exception: it is public, so its names, files and patterns may be cited
+  here. In code it is still only an optional dependency.
+<!-- REUSE-IgnoreStart -->
+- **Apache-2.0 and REUSE**: every new source file starts with the SPDX header `mix.exs` has; a file that cannot carry one is
+  listed in `REUSE.toml`. `reuse lint` passes before a push. `CHANGELOG.md` says only `- Initial version` under 0.0.1;
+  from 0.0.2 on, every change a user sees gets a line.
+<!-- REUSE-IgnoreEnd -->
 
 ## Pull request
 
@@ -83,6 +103,9 @@ lines, steps as checkboxes, and `Done when` checkboxes (each a test, a log line 
 library bug: example code in a fenced block, the workaround used today, one `Done when` line.
 
 ## Handoff
+
+There is no root handoff file: the newest file in `docs/handoffs/` is the handoff. Before it is written: the list of "Landing" is done, CI green on the last pushed
+commit, the branch not behind `master`, and every clone clean and pushed.
 
 `docs/handoffs/YYYY-MM-DD-<task-slug>.md`, written with the `writing-for-agents` skill:
 

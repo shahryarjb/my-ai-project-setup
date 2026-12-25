@@ -25,6 +25,17 @@ What a repeated call does: [jobs-that-run-twice.md](jobs-that-run-twice.md).
 10. What a plugin raises is caught where it is asked, counted, and shown by the name of the error. Its message is never kept, sent
     or shown.
 
+## Secrets and AI
+
+Hard rules 11 and 29 in full.
+
+- **No secrets** in files, issues, commits or chat. <!-- FIT: the keys of this project --> are core `:secret`
+  settings of the site, handed only to the client that uses them.
+  What a failure may say of a person: [errors.md](../principles/errors.md).
+- **AI only through Mishka Automation**: {{NAME}} names a job (`{{AREA}}.draft_text`) and gets back a draft
+  that a person accepts; it never names a model and never lets one change a record. Automation is an optional
+  dependency: {{NAME}} compiles and runs without it, and where it is off for a site nothing of it shows.
+
 ## To add
 
 - **An event for the outside**: its name, its notice, its words, and what it carries. A name that went out is never changed.

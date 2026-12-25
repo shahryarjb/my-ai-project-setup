@@ -9,6 +9,33 @@ version in `mix.lock` (and the newest one), its CHANGELOG, and the Ash blog
 These facts were read in the docs or found in sibling extensions (Ash 3.38.1 to 3.42.1, AshPostgres
 2.16.0, AshOban 0.10.3; last read 2026-12-20). Check a fact again when you first rely on it.
 
+## Migrations and snapshots
+
+**Migrations and resource snapshots are made and changed only by `mix ash.codegen <name>`, never by hand**: no file in
+`priv/repo/migrations/` or `priv/resource_snapshots/` is written, edited or deleted, a generated one that looks wrong
+included. A migration written by hand drifts from its snapshot, and the next codegen then writes a wrong one. Change the
+resource and run it again; when that cannot fix it, stop and ask the owner. Here both folders are only the suite's database,
+and gitignored. They run with `mix ash.migrate` or `mix ash.setup`; `.claude/settings.json` refuses edits to them.
+
+## Ash before anything of our own
+
+Hard rules 4, 21 and 22 in full.
+
+- **Ash for everything**: data, rules and work live in Ash resources and actions (validations,
+  changes, preparations, policies, calculations, aggregates, AshOban triggers). No Ecto query, no
+  context module and no business logic in a LiveView when Ash can say it.
+- **The Ash ecosystem first, checked deeply in the newest docs**: before designing data, rules, reactions, history or
+  jobs, read the newest docs of Ash and its extensions on hexdocs and the Ash blog (<https://ash-hq.org/blog>), where new
+  features land first. Use what they offer before writing it; when it does not fit, write why in `docs/agents/ash.md`, with
+  the date and the version. This repo is always multi-tenant (`site_id`, attribute strategy), versioned (AshPaperTrail) and event-based, so the
+  ecosystem's pieces for those come first: AshOban, AshPaperTrail, AshArchival, AshStateMachine, AshEvents. A resource that
+  reacts to another resource's action does it by a signal, never by an `after_action` that calls the other domain; another
+  extension extends us by mishka_installer events, never by our signals. "The state at a past time" and "a change that takes
+  effect later" are a temporal resource first. Both, with their limits: `docs/agents/ash.md`.
+- **Ash's newest features are re-checked at every Ash bump**: when `mix.lock` moves Ash or an
+  Ash extension, read its CHANGELOG and the blog since the last version, and update
+  `docs/agents/ash.md` with what we now use or why we do not yet.
+
 ## Always
 
 - **Multi-tenant:** every resource is a site row, `multitenancy do strategy :attribute; attribute
@@ -67,6 +94,30 @@ policy is `forbid_if always()`, so no person ever passes it; a test fails on one
   4. the `tenant:` is the site the caller names, or the `site_id` of a record our code read itself, never a value
      a browser or a plugin sent.
 - **A read with `authorize?: false`** follows the same four, and gives a page only what its reader may see.
+
+## Sites
+
+The words are in `GLOSSARY.md`, the same as the host's.
+
+- A record is **per site**: it carries `site_id`. <!-- FIT: what is unique per site -->
+- A **master user** (no `site_id`) reads every site's rows through `master_*` actions, limited by its permissions;
+  a full dashboard admin can do everything.
+- A **site user** reads and writes only its own site's rows.
+- A plugin, a job, an import, an export or an API call always acts with the acting user's site and permissions,
+  never more.
+- A site user who passes another site's tenant or names another site reads nothing.
+- A **global record** (no `site_id`) is seen by every site next to its own rows and written only by a master user.
+  <!-- FIT: whether this project has global records -->
+- <!-- FIT: the actions a visitor or an outside service may run, each of which checks its caller itself -->
+
+Hard rule 25 in full. **Every site is isolated by `site_id`**: attribute multitenancy on a private `site_id`, and one policy rule per
+permission area. A master reads all sites through `master_*` actions and changes one site; every form works for a
+master (with a site choice) and for a site admin. The tenant test covers a resource from its first commit. A site's
+keys are never used for another. A tenant narrows only what an action reads: a query from `data_layer_query` names
+its site in the filter (`site_id == ^site_id`), and each such report has a test with two sites.
+**What a visitor is not shown, no answer tells**: a filter, a sort, a relationship or a count gives a hidden value
+away too, and Ash does not hold one that goes through a relationship to the field policies at its end. Before a
+resource gets a `public_` or `my_` read, or is reached from one: `docs/agents/ash.md`, "What a visitor is not shown".
 
 ## What a visitor is not shown
 

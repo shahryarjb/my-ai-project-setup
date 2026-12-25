@@ -12,3 +12,4 @@ Copy one only when its line is true of the project. `bin/setup` copies none of t
 | `docs/agents/test-kit.md`, `test/credo/render_async.ex` | the project ships a test kit and has admin pages | copy both, add the check to `.credo.exs` |
 | `.github/workflows/masters.yml`, `.github/actions/beside-masters/` | the project must be tried against the `master` of its sibling packages before a release | copy both and name the siblings |
 | `commercial-license/` | the extension is sold, not open source | follow its README; without it a project is Apache-2.0 |
+| `.claude/skills/{ask-matt,chief-of-staff,loop-me,teach,to-questionnaire,wizard,writing-beats,writing-fragments,writing-shape}/` | the project has work that is not code: teaching, drafting articles, questionnaires, a wizard for a person's steps. `ask-matt` is the guide to the whole set, so it comes only with all of them | copy the folder, and add its line to Matt Pocock's block of `REUSE.toml` (MIT) |

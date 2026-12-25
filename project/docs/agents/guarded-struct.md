@@ -11,6 +11,15 @@ several small struct modules. When you touch a shape that is still several files
 `mishka_automation/lib/mishka_automation/workflow/definition.ex`: a whole definition with its trigger, inputs, steps, edges and
 limits, nested to the bottom.
 
+## The rule
+
+Hard rule 13 in full. **guarded_struct for every shape, in its advanced form**: every struct and map-shaped value, inside an Ash resource
+(`GuardedStruct.AshResource`, `auto_wire true`) or outside it; never `defstruct`, a hand-made `new/1` or several small
+modules for one shape. **The pattern of Mishka Automation with guarded_struct is always the preferred one** (owner,
+2026-12-22): one nested shape made through `builder/1` in place of several small struct modules, so files go away. Look for
+the option that says it before writing code. Which option, and where a shape belongs: `docs/agents/guarded-struct.md`,
+before declaring data.
+
 ## Decide where a shape belongs
 
 Take the first line that fits.
