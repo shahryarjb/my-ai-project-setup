@@ -7,5 +7,5 @@ This repo holds the files other projects take for their agents. It is public.
 - A project's own words are a placeholder or a `FIT` line, never a real product's.
 - `project/` holds what every project gets; what only some need goes to `optional/` with a line saying when.
 - After a change: `bash -n bin/*`, `bin/setup` into an empty folder, no placeholder left, `reuse lint`.
-- A new or removed file of `project/` gets its line in `bin/files.tsv` and in the table of `README.md`.
+- A new or removed file of `project/` gets its line in `bin/files.tsv`.
 - Never push without the owner.
