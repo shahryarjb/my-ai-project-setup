@@ -38,3 +38,22 @@ branches are pushed, master changes only through a pr, and nobody forc	project/d
 a push the git hook refuses is handed to the owner.	project/docs/contracts.md	the same rule in other words
 not to be undone permissions in .claude/settings.json a forced push	project/docs/guardrails.md	a rule on `.env` was added to the sentence
 a script, an alias or git -c	project/docs/guardrails.md	a rule on `.env` was added to the sentence
+simplicity, libraries, style, data, errors, processes, telemetry, test	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+add an idea from a book books.md (books.md)	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+an idea is kept by its topic, not by its book:	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+who writes a process needs one page on processes, not a summary of eac	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+so it goes into the page of its topic, in this form:	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+a short good and bad example from our own code.	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+the book, its author, the chapter.	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+would we write it differently without it? if not, leave it out:	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+a model knows the famous books already.	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+does it fit what we decided? books disagree with each other and with a	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+one page gives one answer, and ours wins.	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+an idea that would change a hard rule goes to the owner first.	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+is it there already? then sharpen that line;	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+can credo or a test hold it? then write the check, and the page names 	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+in our own words. an idea is free to use;	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+no copied page, table, figure, code sample or chapter by chapter summa	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+a quote is rare, short and named as one.	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+book author what we took page	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+the owner names the books.	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project

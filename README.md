@@ -56,7 +56,7 @@ that differ: a better general line comes here first.
 | Place in a project | Holds |
 |---|---|
 | `AGENTS.md` | what every task needs, one or two sentences a rule |
-| `docs/principles/` | how we write Elixir in any project, and the ideas from books |
+| `docs/principles/` | how we write Elixir in any project |
 | `docs/agents/` | how it is done in a CMS extension |
 | `.claude/skills/` | the steps of a job |
 

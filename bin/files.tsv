@@ -166,7 +166,6 @@ copy	docs/contracts.md
 fit	docs/guardrails.md
 copy	docs/handoffs/README.md
 copy	docs/principles/README.md
-fit	docs/principles/books.md
 copy	docs/principles/data.md
 copy	docs/principles/errors.md
 copy	docs/principles/libraries.md

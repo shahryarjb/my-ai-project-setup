@@ -24,7 +24,7 @@ Short pages for people and agents. A page that is not reachable from here fails
 ## Principles
 
 [principles/README.md](principles/README.md): how we write Elixir in any project, one topic a page: simplicity, libraries, style, data,
-errors, processes, telemetry, testing, performance, and the ideas we took from books.
+errors, processes, telemetry, testing and performance.
 
 ## Guides
 

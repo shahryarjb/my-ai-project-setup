@@ -62,6 +62,9 @@ The files as they were when this repo was filled. A commit does not change, so t
 
 ## Left out
 
+Notes from books are not kept here nor in a project (owner, 2026-12-25). An idea that became a rule of ours stands in
+`project/docs/principles/` as any other rule.
+
 | Path (in `git ls-files`) | Repo | Why |
 |---|---|---|
 | `lib/`, `priv/`, `config/`, `develop/`, `dev/` | A, C | product code, data, design and dev seeds |

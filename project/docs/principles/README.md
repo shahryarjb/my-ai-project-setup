@@ -14,7 +14,6 @@ Read the one page your task needs, not all of them.
 | emit or name an event for operators and tests | [telemetry.md](telemetry.md) |
 | write a test, or meet a slow or flaky one | [testing.md](testing.md) |
 | make something faster, or write code many users hit | [performance.md](performance.md) |
-| add an idea from a book | [books.md](books.md) |
 
 ## What wins
 
