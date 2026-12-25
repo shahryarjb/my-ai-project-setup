@@ -57,3 +57,24 @@ no copied page, table, figure, code sample or chapter by chapter summa	SOURCES.m
 a quote is rare, short and named as one.	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
 book author what we took page	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
 the owner names the books.	SOURCES.md	taken out on the owner's word (2026-12-25): books are not part of a project
+mishka cms core (https://github.com/mishka-group/mishka cms core):	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+the engine, the reference for core patterns.	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+mishka blog (https://github.com/mishka-group/mishka blog) and mishka d	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+mishka cms builder (https://github.com/mishka-group/mishka cms builder	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+mishka cms (https://github.com/mishka-group/mishka cms):	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+mishka installer (https://github.com/mishka-group/mishka installer):	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+mishka gervaz (https://github.com/mishka-group/mishka gervaz):	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+guarded struct (https://github.com/mishka-group/guarded struct):	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+mishka chelekom (https://github.com/mishka-group/mishka chelekom):	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+mishka pay (https://github.com/mishka-group/mishka pay):	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+the payment sdk, and the model for a package's mix ci , agents.md and	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+igniter css (https://github.com/ash-project/igniter css) and igniter j	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+the migration extension (https://github.com/mishka-group/mishka cms mi	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+the repos are listed in skill.md under "where to read the code".	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+lib/ app.ex the ash domain + code interfaces app/ application.ex super	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+source.ex, target.ex) resources/ <resource .ex ash resources, guardeds	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+telemetry) workers/ helpers/ code only the jobs use plugins/ mishka in	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+routes(:admin :public :api) sidebar menu.ex the "sidebar:menus" plugin	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+the menu entry, and each page's permission written once live/admin/das	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+tables and forms are mishka gervaz live/admin/dashboard/<page /index.h	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now
+downloads, feeds, webhooks (routes(:api)) templates/ function componen	project/docs/STRUCTURE.md	the list of repos and the tree of an extension have one page now

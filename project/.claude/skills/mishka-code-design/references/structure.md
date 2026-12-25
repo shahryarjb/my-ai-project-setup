@@ -1,6 +1,6 @@
 # File and module layout
 
-Read the repo you are in first. Its existing tree is the authority, and this file only summarises it. The repos are listed in SKILL.md under "Where to read the code". Read a local checkout or `deps/<repo>` when you have one, and GitHub otherwise.
+Read the repo you are in first. Its existing tree is the authority, and this file only summarises it. The repos are listed in `docs/STRUCTURE.md`. Read a local checkout or `deps/<repo>` when you have one, and GitHub otherwise.
 
 ## Shared rules
 
@@ -33,34 +33,7 @@ Read the repo you are in first. Its existing tree is the authority, and this fil
 
 ## An extension (mishka_blog, mishka_document, mishka_cms_migration)
 
-```
-lib/
-  app.ex                      # the Ash domain + code interfaces
-  app/
-    application.ex            # supervises the extension's mishka_installer plugins (plugins/0)
-    provision.ex              # what installing on a site creates (permissions, settings)
-    events.ex                 # the events the extension fires
-    <behaviour>.ex            # a contract other extensions implement (e.g. source.ex, target.ex)
-    resources/
-      <resource>.ex           # Ash resources, guardedstruct inside
-      __changes/  __validations/  __calculations/  __preparations/ …
-    workers.ex                # what the app attaches for its jobs (e.g. telemetry)
-    workers/__helpers/        # code only the jobs use
-    plugins/                  # mishka_installer hook modules (blog style)
-  app_web/                    # every extension with pages has it (mishka_blog is the reference)
-    routes.ex                 # App.Web.Routes, @behaviour MishkaCmsCore.ExtensionRouter: routes(:admin | :public | :api)
-    sidebar_menu.ex           # the "sidebar:menus" plugin: the menu entry, and each page's permission written once
-    live/admin/dashboard/<page>/index.ex       # one thin LiveView per admin page; tables and forms are mishka_gervaz
-    live/admin/dashboard/<page>/index.html.heex
-    controllers/              # plain HTTP: downloads, feeds, webhooks (routes(:api))
-    templates/                # function components shared by the pages
-    ash_json_api_router.ex    # only when the extension serves JSON:API
-test/
-  support/                    # DataCase, factory, test plugins/fakes
-  fixtures/                   # recorded real responses
-config/                       # standalone dev/test config
-mix.exs                       # mishka_dep/2 helper: sibling checkout or Hex
-```
+The tree, with what each folder is for: `docs/STRUCTURE.md`, "This project".
 
 The CMS finds the routes by name: the host config lists the web namespace (`config :mishka_cms_core, extensions: [MishkaCmsCoreWeb, AppWeb]`) and the core mounts `AppWeb.Routes`. A new extension adds both on day one, with empty route lists until its pages exist.
 

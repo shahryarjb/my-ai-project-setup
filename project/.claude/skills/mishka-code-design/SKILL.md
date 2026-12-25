@@ -25,17 +25,7 @@ What holds in any Elixir project stands in `docs/principles/` of the repo (`docs
 
 Read each repo in this order. If someone has a local checkout of it, usually a sibling folder (`../<repo>`) next to the one you're in, read that. If the current project depends on it, read `deps/<repo>`. Otherwise read it on GitHub.
 
-- [mishka_cms_core](https://github.com/mishka-group/mishka_cms_core): the engine, the reference for core patterns.
-- [mishka_blog](https://github.com/mishka-group/mishka_blog) and [mishka_document](https://github.com/mishka-group/mishka_document): the reference extensions.
-- [mishka_cms_builder](https://github.com/mishka-group/mishka_cms_builder): the editor.
-- [mishka_cms](https://github.com/mishka-group/mishka_cms): the host app.
-- [mishka_installer](https://github.com/mishka-group/mishka_installer): plugins, events, hooks.
-- [mishka_gervaz](https://github.com/mishka-group/mishka_gervaz): admin forms and tables.
-- [guarded_struct](https://github.com/mishka-group/guarded_struct): input schema.
-- [mishka_chelekom](https://github.com/mishka-group/mishka_chelekom): UI components.
-- [mishka_pay](https://github.com/mishka-group/mishka_pay): the payment SDK, and the model for a package's `mix ci`, `AGENTS.md` and test kit.
-- [igniter_css](https://github.com/ash-project/igniter_css) and [igniter_js](https://github.com/ash-project/igniter_js): the CSS and JS parsers.
-- mishka_cms_migration: the migration extension (https://github.com/mishka-group/mishka_cms_migration).
+Which repo holds what, and who depends on whom: `docs/STRUCTURE.md`. Start with `mishka_cms_core` for the engine and `mishka_blog` or `mishka_document` for an extension. The CSS and JS parsers are [igniter_css](https://github.com/ash-project/igniter_css) and [igniter_js](https://github.com/ash-project/igniter_js).
 
 ## How Mishka code is built
 

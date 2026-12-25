@@ -40,6 +40,7 @@ The files as they were when this repo was filled. A commit does not change, so t
 | `docs/agents/writing-a-plugin.md` | C's `docs/plugins/README.md` and `usage-rules.md`; A's `docs/plugin-in-one-page.md` | `a0558e51`, `0bf3ec67` |
 | `docs/handoffs/README.md`, `GLOSSARY.md`, `usage-rules*`, `dependency-rules.md` | skeletons written from C and A | - |
 | `FRICTION.md`, `TODO.md` | the rules of the two files, with an empty table | - |
+| `project/docs/STRUCTURE.md` | new (2026-12-25): the repos from their `mix.exs` and GitHub pages, the tree from Blog, Automation and this setup | - |
 | `project/docs/principles/` | the general parts of the `mishka-code-design` skill and of `AGENTS.md`, moved word for word; `data.md`, `performance.md` and the first five lines of `errors.md` are new, from Elixir's own anti-pattern pages and our rules (2026-12-25) | - |
 | `optional/commercial-license/`, `LICENSES/LicenseRef-Mishka-Commercial.txt` | the owner's own licence text, taken in at their word (2026-12-25) | - |
 | `optional/.claude/skills/jido/`, `docs/agents/jido.md`, `rules/mcp-and-jido.md` | A (rules 9, 20, 21, 27, 28) | `0bf3ec67` |

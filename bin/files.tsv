@@ -137,6 +137,7 @@ fit	TODO.md
 fit	dependency-rules.md
 fit	docs/INDEX.md
 fit	docs/REVIEW.md
+fit	docs/STRUCTURE.md
 fit	docs/adr/README.md
 copy	docs/adr/adr-template.md
 fit	docs/agents/admin-pages.md

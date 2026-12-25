@@ -19,6 +19,7 @@ put right. A decision here that names the owner and a date stands over the skill
 | Before you | Read |
 |---|---|
 | write Elixir: a function, a process, an error, a test, a dependency | the one page of `docs/principles/README.md` that fits |
+| add a file, a folder or a dependency, or look for which repo has something | `docs/STRUCTURE.md` |
 | start a clone, a server or a browser check; look for code to copy; write a TODO or a limit; end a task | `docs/agents/working.md` |
 | write a word a person reads | `docs/agents/words.md` |
 | format a number or a date; touch languages or translations | `.claude/skills/mishka-localize-image/SKILL.md` |
