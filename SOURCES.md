@@ -50,6 +50,7 @@ The files as they were when this repo was filled. A commit does not change, so t
 | `project/docs/principles/` | the general parts of the `mishka-code-design` skill and of `AGENTS.md`, moved word for word; `data.md`, `performance.md` and the first five lines of `errors.md` are new, from Elixir's own anti-pattern pages and our rules (2026-12-25) | - |
 | `library/` | new (2026-12-25): the same files said for a package that works without the CMS; the rules keep their names and numbers | - |
 | `optional/docs/agents/mob.md` | new (2026-12-25): Mob's own rules and guides, linked, and what Mishka Chelekom's native components taught | - |
+| "Rehearse the tag" in `mishka-release`, "A device test that fails in CI" in `optional/docs/agents/mob.md`, "A change in another repo" in `working.md` | new (2026-12-27): what the 0.0.11 release of Mishka Chelekom taught, and the owner's rule for a repo inside a repo | - |
 | `optional/commercial-license/`, `LICENSES/LicenseRef-Mishka-Commercial.txt` | the owner's own licence text, taken in at their word (2026-12-25) | - |
 | `optional/.claude/skills/jido/`, `docs/agents/jido.md`, `rules/mcp-and-jido.md` | A (rules 9, 20, 21, 27, 28) | `0bf3ec67` |
 | `optional/docs/agents/test-kit.md`, `money.md`, `test/credo/render_async.ex`, `rules/`, `masters.yml`, `beside-masters` | C; one kit paragraph from A | `a0558e51`, `0bf3ec67` |
