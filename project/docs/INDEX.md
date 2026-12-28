@@ -34,7 +34,7 @@ errors, processes, telemetry, testing and performance.
 | [agents/working.md](agents/working.md) | clones, tests, browser checks, code to copy, known gaps |
 | [agents/words.md](agents/words.md) | words a person reads |
 | [agents/ash.md](agents/ash.md) | how Ash is used here |
-| [ecosystem.md](ecosystem.md) | which Ash and Jido libraries to look at first |
+| [ecosystem.md](ecosystem.md) | which Mishka, Ash and Jido libraries to look at first |
 | [agents/guarded-struct.md](agents/guarded-struct.md) | shapes |
 | [agents/generators.md](agents/generators.md) | Igniter, macros, DSLs |
 | [agents/extension-wiring.md](agents/extension-wiring.md) | routes, plugins, the host |
