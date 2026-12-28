@@ -63,7 +63,7 @@ The files as they were when this repo was filled. A commit does not change, so t
 |---|---|---|
 | mishka-code-design: A, C and H differ | C, plus A's two sentences | C is fullest and holds H's "read the docs" text; H's other lines are older |
 | mishka-localize-image: A and C differ, H has none | C: an extension ships English only | newer decision; A's text about shipping filled languages is superseded |
-| the `verify` skill: three different | the generic steps, products as `FIT` | each was about its own product |
+| the `verify` skill: three different | the generic steps, products as `FIT`; "Read what really happened" is from A | each was about its own product |
 | `.claude/settings.json` | C | the fullest deny list, plugins and hook |
 | the git rule: C commits to `master`, A uses one PR | branch and PR; C's in `optional/rules/commits-to-master.md` | the PR rule is the skill's |
 | REVIEW.md at the root in C and A | `docs/REVIEW.md` | the owner's rule |
