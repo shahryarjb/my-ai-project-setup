@@ -23,6 +23,7 @@ put right. A decision here that names the owner and a date stands over the skill
 | start a clone, a server or a browser check; look for code to copy; write a TODO or a limit; end a task | `docs/agents/working.md` |
 | write a word a person reads | `docs/agents/words.md` |
 | format a number or a date; touch languages or translations | `.claude/skills/mishka-localize-image/SKILL.md` |
+| look for a library, or want to add one | `docs/ecosystem.md` |
 | add a dependency, a resource, a mix task, a macro or a DSL | `docs/agents/generators.md` |
 | add a page, a route, a menu entry or a hook | `docs/agents/extension-wiring.md`, then `docs/agents/admin-pages.md` |
 | change a table or a form | `docs/agents/tables-and-forms.md` |

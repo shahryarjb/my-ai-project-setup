@@ -188,3 +188,7 @@ keep this sentence only when the repo is private:	project/docs/agents/words.md	t
 it writes our messages into the core's public .pot files.	project/docs/agents/words.md	the core no longer has that task
 each page reads its own gate from here:	project/docs/agents/extension-wiring.md	the core's PageGuard gates each page already
 mishka chelekom 0.0.11-alpha.4 yes yes protected	project/.claude/skills/mishka-release/references/repos.md	0.0.11 is released
+jido chat + jido chat (slack, telegram	optional/docs/agents/jido.md	checked again on 2026-12-28
+jido connect spark dsl for connectors	optional/docs/agents/jido.md	checked again on 2026-12-28
+jido browser browser actions for agents	optional/docs/agents/jido.md	checked again on 2026-12-28
+jido otel , jido live dashboard opentelemetry bridge	optional/docs/agents/jido.md	checked again on 2026-12-28
