@@ -6,6 +6,8 @@ Hard rules 21 and 22. Read the newest docs before designing: hexdocs for each pa
 version in `mix.lock` (and the newest one), its CHANGELOG, and the Ash blog
 (<https://ash-hq.org/blog>). The local copies are in `deps/<pkg>/documentation`.
 
+Which Ash library exists for what, and how to choose one: [ecosystem.md](../ecosystem.md).
+
 These facts were read in the docs or found in sibling extensions (Ash 3.38.1 to 3.42.1, AshPostgres
 2.16.0, AshOban 0.10.3; last read 2026-12-20). Check a fact again when you first rely on it.
 

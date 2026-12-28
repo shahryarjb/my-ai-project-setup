@@ -168,6 +168,7 @@ fit	docs/agents/working.md
 fit	docs/agents/writing-a-plugin.md
 copy	docs/artifacts/README.md
 copy	docs/contracts.md
+copy	docs/ecosystem.md
 fit	docs/guardrails.md
 copy	docs/handoffs/README.md
 copy	docs/principles/README.md
