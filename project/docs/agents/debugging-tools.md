@@ -11,7 +11,7 @@ Each was tried on 2026-12-25; the versions are in the text.
 | which process, how much memory, which calls arrive | recon: [recon.md](recon.md) | a dependency of dev and test |
 | "I clicked and it broke": what the page got, in what order | PhoenixReplay, below | for the hunt only |
 | a person wants to see a page's assigns change as they click | LiveDebugger, below | for the hunt only |
-| you wrote a process, a supervisor or an ETS table: can it deadlock or race | Argus, below | nothing |
+| you wrote a process, a supervisor or an ETS table: can it deadlock or race | Argus, below | a dependency of dev and test |
 
 **"For the hunt only"** means: in your own clone, on your own port and database, never on the owner's 4040, and in no commit. Before the first
 change `git status` is clean; after the hunt `git diff` shows only the fix. For {{NAME}} the clone is one of the CMS host, since
@@ -61,18 +61,16 @@ an agent gets more from PhoenixReplay.
 table, wrong supervision and messages nobody handles.
 
 ```bash
-mix escript.install hex argus_beam
-mix compile
-argus --project beams --ebin _build/dev/lib/{{APP}}/ebin --state-dir _build/argus --analyses otp,security
+mix argus --analyses otp,security
+mix argus --fail-on error
 ```
 
-- The command is written out for a reason: plain `argus` refuses a Mix project, `--all` can crash outside Mix (exit 3), and without
-  `--state-dir` it leaves an `.argus/` folder here. The folder for `PATH` is the one of [insider.md](insider.md).
-- Exit 0 is a run, with or without findings (`--fail-on error` changes that); 3 means it could not look, not that all is well.
+- `mix argus` compiles the project first. Exit 0 is a run, with or without findings (`--fail-on error` changes that); 3 means it could
+  not look, not that all is well.
 - Run it after work on a process, a supervisor or a table, and before a release. It is no step of `mix ci`: the first run fetches an
   engine of about 150 MB and takes minutes; later ones take seconds when little changed.
 - **A finding is a lead.** Read the code it names, and prove it with a test before you fix it. In our own code one was wrong: a timer it
   called unguarded stood behind `connected?/1`.
 - **"0 findings" is no proof.** It missed a race we planted, and an old build has nothing to find: compile first, and check that
   the folder holds this project's modules.
-- Its store in `~/.cache/argus` grows; `argus gc` empties what is no longer used.
+- Its store in `~/.cache/argus` grows; `mix argus.gc` empties what is no longer used.

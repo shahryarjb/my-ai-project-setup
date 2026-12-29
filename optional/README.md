@@ -7,6 +7,7 @@ Copy one only when its line is true of the project. `bin/setup` copies none of t
 | `.claude/skills/jido/`, `docs/agents/jido.md` | the project builds agents on Jido | copy both, add `rules/mcp-and-jido.md` to `AGENTS.md`, add the Apache licence note of the skill to `REUSE.toml` |
 | `rules/mcp-and-jido.md` | the project serves an MCP hub, or builds on Jido | add its rules at the end of the hard rules, with the next numbers |
 | `rules/money-and-payments.md`, `docs/agents/money.md` | the project keeps amounts of money or takes payments | copy the guide, add the rule to `AGENTS.md` |
+| `rules/browser-tests.md`, `docs/agents/browser-tests.md` | the project has LiveView pages: consider it for every one; the owner's Chrome check stays | copy the guide, add the rule to `AGENTS.md`, add `phoenix_test_playwright` to test deps and the Playwright install step to CI |
 | `rules/design-folder.md` | the project has a clickable design in `develop/` | add the section to `docs/agents/working.md` |
 | `rules/commits-to-master.md` | the owner says, in writing, that this repo takes commits on `master` with no PR | replace the branch and PR rule of `AGENTS.md` and `docs/contracts.md` |
 | `docs/agents/mob.md` | the project has a native app made with [Mob](https://github.com/GenericJam/mob) | copy it, add its line to the tables of `AGENTS.md` and `docs/INDEX.md` |

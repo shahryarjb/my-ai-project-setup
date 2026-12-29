@@ -11,6 +11,7 @@
       elixirc_paths: elixirc_paths(Mix.env()),
       test_ignore_filters: [&String.starts_with?(&1, ["test/support/", "test/credo/"])],
       package: package(),
+      hex: [cooldown: "7d"],
       dialyzer: dialyzer()
 
   def cli do
@@ -53,6 +54,7 @@
       {:credence, "~> 0.8.1", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
       {:recon, "~> 2.5", only: [:dev, :test], runtime: false},
+      {:argus_beam, "~> 0.28", only: [:dev, :test], runtime: false},
       {:erlfmt, "~> 1.8", only: :dev, runtime: false},
       {:usage_rules, "~> 1.3", only: [:dev]},
       {:igniter, "~> 0.9", only: [:dev, :test]}

@@ -192,3 +192,9 @@ jido chat + jido chat (slack, telegram	optional/docs/agents/jido.md	checked agai
 jido connect spark dsl for connectors	optional/docs/agents/jido.md	checked again on 2026-12-28
 jido browser browser actions for agents	optional/docs/agents/jido.md	checked again on 2026-12-28
 jido otel , jido live dashboard opentelemetry bridge	optional/docs/agents/jido.md	checked again on 2026-12-28
+can it deadlock or race argus, below nothing	project/docs/agents/debugging-tools.md	argus is a dependency of dev and test now
+bash mix escript.install hex argus beam mix compile argus --project beams	project/docs/agents/debugging-tools.md	the mix task comes from the dependency now
+the command is written out for a reason:	project/docs/agents/debugging-tools.md	mix argus is the command now
+plain argus refuses a mix project, --all can crash outside mix (exit 3), and without --state-dir it leaves an .argus/ folder here.	project/docs/agents/debugging-tools.md	mix argus has neither the flag nor the folder
+the folder for path is the one of insider.md (insider.md).	project/docs/agents/debugging-tools.md	the escript is gone
+argus gc empties what is no longer used.	project/docs/agents/debugging-tools.md	the mix task is mix argus.gc
